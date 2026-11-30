@@ -7,20 +7,20 @@ Net direction per theme = each outlet's call (up/down × strength) weighted by h
 
 | Theme | Net tilt | Applied (×0.30) |
 |-------|---------:|----------------:|
-| ai | -0.04 | -0.012 |
-| financials | -0.03 | -0.009 |
-| energy | +0.03 | +0.008 |
-| defense | +0.02 | +0.006 |
+| defense | +0.00 | +0.000 |
+| energy | +0.00 | +0.000 |
 | semis | +0.00 | +0.000 |
+| ai | +0.00 | +0.000 |
 | materials | +0.00 | +0.000 |
+| financials | +0.00 | +0.000 |
 
 **Headlines (outlet → calls):**
-- Houthis claim drone strike on Saudi Aramco's Ras Tanura refinery/export terminal; satellite imagery shows large fire, oil loadings suspended, Brent tops $93 — _energy, defense_ (cnn.com)
-- Treasury (Bessent) sanctions two dozen+ Iranian 'shadow banking' exchange houses/front companies tied to UAE, Turkey, Hong Kong; warns Singapore and Malaysia on secondary sanctions risk as Tehran threatens tanker traffic through Strait of Hormuz — _energy, defense, financials_ (benzinga.com)
-- US Commerce/BIS adds Singapore, Malaysia, Indonesia, Thailand and Brazil to 'unacceptable risk of diversion' list, requiring licenses for advanced AI chip shipments there, to block Chinese remote access to Nvidia GPUs amid Megaspeed diversion scandal — _semis, ai_ (aljazeera.com)
-- China's Ministry of Commerce extends suspension of expanded rare-earth/lithium-battery export controls from Nov 10 to Jan 10 2027, easing near-term scarcity premium for Western rare-earth producers even as April-2025 curbs on heavy rare earths stay in force — _materials_ (spglobal.com)
-- US stock indexes slid in mid-November on worries the AI capex boom may be peaking, even as Anthropic's stock debut drew strong demand; futures markets lean toward a December Fed rate hike (not a cut) as inflation stays elevated under new Chair Warsh — _ai, financials_ (finance.yahoo.com)
-- US-mediated Russia-Ukraine peace talks (Abu Dhabi round) remain stalled over territory and security guarantees, with no date set for a next round, keeping geopolitical risk premium elevated — _defense_ (pbs.org)
+- Iran intensifies Strait of Hormuz tanker attacks even as oil prices slide on a Middle East supply glut; IRGC claims (unverified) several tankers hit by mines/projectiles over consecutive days, keeping a war-risk premium in shipping and crude — _defense, energy_ (bairdmaritime.com)
+- US Commerce/BIS tightens AI chip export rules, adding Malaysia, Singapore, Indonesia, Thailand and Brazil to a licensing-required list to stop Chinese firms getting remote/offshore access to advanced Nvidia-class chips, ahead of a Trump-Xi meeting — _semis, ai_ (newkerala.com)
+- China's Ministry of Commerce extends its suspension of expanded rare-earth/lithium-battery/graphite export controls from Nov 10 to Jan 10 2027 as part of the US-China trade truce, easing the near-term scarcity premium for Western/non-China critical-minerals producers — _materials_ (spglobal.com)
+- Federal Reserve holds its benchmark rate steady on Oct 28 despite elevated (~3.7%) inflation and gives little signal on its next move; markets now price ~85% odds of a hike (not a cut) at the Dec 8-9 meeting — _financials_ (ajc.com)
+- US-mediated Russia-Ukraine talks in Abu Dhabi (first direct round in 9 months) and a follow-up Moscow meeting with Putin yield little progress; Kremlin holds firm on Donbas/territorial demands and disputes European participation in the next round — _defense_ (prio.org)
+- AI-stock selloff and partial rebound in the Nasdaq/chip complex in mid-November amid doubts about peak AI capex spending and fallout from an Nvidia-related controversy, underscoring elevated volatility in AI-linked equities — _ai_ (axios.com)
 
 **Outlet reliability (learned, per theme):**
 - ajc.com (overall 0.31): financials 0.20
@@ -56,24 +56,24 @@ Net direction per theme = each outlet's call (up/down × strength) weighted by h
 |---|--------|---------:|-----------:|-----:|--------|
 | 1 | **PANW** | +0.63 | +0.63 | +0.00 | tech,cyber |
 | 2 | **TGT** | +0.63 | +0.63 | +0.00 | industrial_consumer |
-| 3 | **SAIC** | +0.62 | +0.62 | +0.02 | defense |
-| 4 | **OKTA** | +0.62 | +0.62 | +0.00 | cyber |
+| 3 | **OKTA** | +0.62 | +0.62 | +0.00 | cyber |
+| 4 | **SAIC** | +0.62 | +0.62 | +0.00 | defense |
 | 5 | **TENB** | +0.61 | +0.61 | +0.00 | cyber |
 | 6 | **VRNS** | +0.61 | +0.61 | +0.00 | cyber |
-| 7 | **MPC** | +0.60 | +0.59 | +0.03 | energy |
-| 8 | **CRWD** | +0.60 | +0.60 | +0.00 | cyber |
-| 9 | **PSX** | +0.59 | +0.58 | +0.03 | energy |
-| 10 | **VLO** | +0.59 | +0.58 | +0.03 | energy |
-| 11 | **S** | +0.58 | +0.58 | +0.00 | cyber |
+| 7 | **CRWD** | +0.60 | +0.60 | +0.00 | cyber |
+| 8 | **MPC** | +0.59 | +0.59 | +0.00 | energy |
+| 9 | **S** | +0.58 | +0.58 | +0.00 | cyber |
+| 10 | **PSX** | +0.58 | +0.58 | +0.00 | energy |
+| 11 | **VLO** | +0.58 | +0.58 | +0.00 | energy |
 | 12 | **MRNA** | +0.57 | +0.57 | +0.00 | healthcare |
 | 13 | **AMD** | +0.56 | +0.56 | +0.00 | ai,semis |
-| 14 | **QLYS** | +0.56 | +0.56 | +0.00 | cyber |
-| 15 | **FTNT** | +0.56 | +0.56 | +0.00 | cyber |
+| 14 | **DELL** | +0.56 | +0.56 | +0.00 | ai |
+| 15 | **QLYS** | +0.56 | +0.56 | +0.00 | cyber |
 
 ## Bottom 8 — likely DOWN
-- SOUN -0.81 (ai)
-- BBAI -0.81 (ai)
+- SOUN -0.80 (ai)
 - JOBY -0.80 (space)
+- BBAI -0.80 (ai)
 - LAES -0.80 (quantum)
 - AVAV -0.78 (defense)
 - RGTI -0.78 (quantum)
