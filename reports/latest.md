@@ -7,20 +7,21 @@ Net direction per theme = each outlet's call (up/down × strength) weighted by h
 
 | Theme | Net tilt | Applied (×0.30) |
 |-------|---------:|----------------:|
+| ai | +0.28 | +0.084 |
+| semis | +0.28 | +0.084 |
 | defense | +0.00 | +0.000 |
 | energy | +0.00 | +0.000 |
-| semis | +0.00 | +0.000 |
-| ai | +0.00 | +0.000 |
 | materials | +0.00 | +0.000 |
 | financials | +0.00 | +0.000 |
 
 **Headlines (outlet → calls):**
-- Iran intensifies Strait of Hormuz tanker attacks even as oil prices slide on a Middle East supply glut; IRGC claims (unverified) several tankers hit by mines/projectiles over consecutive days, keeping a war-risk premium in shipping and crude — _defense, energy_ (bairdmaritime.com)
-- US Commerce/BIS tightens AI chip export rules, adding Malaysia, Singapore, Indonesia, Thailand and Brazil to a licensing-required list to stop Chinese firms getting remote/offshore access to advanced Nvidia-class chips, ahead of a Trump-Xi meeting — _semis, ai_ (newkerala.com)
-- China's Ministry of Commerce extends its suspension of expanded rare-earth/lithium-battery/graphite export controls from Nov 10 to Jan 10 2027 as part of the US-China trade truce, easing the near-term scarcity premium for Western/non-China critical-minerals producers — _materials_ (spglobal.com)
-- Federal Reserve holds its benchmark rate steady on Oct 28 despite elevated (~3.7%) inflation and gives little signal on its next move; markets now price ~85% odds of a hike (not a cut) at the Dec 8-9 meeting — _financials_ (ajc.com)
-- US-mediated Russia-Ukraine talks in Abu Dhabi (first direct round in 9 months) and a follow-up Moscow meeting with Putin yield little progress; Kremlin holds firm on Donbas/territorial demands and disputes European participation in the next round — _defense_ (prio.org)
-- AI-stock selloff and partial rebound in the Nasdaq/chip complex in mid-November amid doubts about peak AI capex spending and fallout from an Nvidia-related controversy, underscoring elevated volatility in AI-linked equities — _ai_ (axios.com)
+- Oil rises more than 1%, Brent tops $92/bbl, as attacks resume in the Strait of Hormuz, reviving the shipping/war-risk premium even amid a backdrop of oversupply fears — _defense, energy_ (bnnbloomberg.ca)
+- OPEC+'s Nov 29 ministerial meeting ends with no 2027 production-quota decision (punted to June 2027) amid Iraq/Kazakhstan capacity disputes; Q1 2027 quotas reportedly held unchanged, with analysts flagging a brewing supply surplus — _energy_ (ogj.com)
+- Russia and Ukraine trade massive drone barrages killing at least 4, even as US-mediated peace talks continue; no breakthrough, next Abu Dhabi round not expected before next week — _defense_ (pbs.org)
+- Nvidia rallies and AI/tech stocks lead a Wall Street rebound to start December after Trump reportedly floated (via Semafor, no direct talks confirmed) the idea of a US government stake in Nvidia — _ai, semis_ (bloomberg.com)
+- Nvidia expands export-control and chip-tracking programs (Fleet Intelligence, covering 100,000+ datacenter GPUs) as CEO Jensen Huang heads to Congress this week to testify on China chip supply issues; separately, reports of AI chip rental rates falling up to 40% in two weeks raise demand-softness concerns — _semis, ai_ (cnbc.com)
+- China's extension of its rare-earth/lithium/graphite export-control suspension (through Jan 10, 2027, under the US-China trade truce) remains in force, continuing to ease the near-term scarcity premium for non-China critical-minerals producers even as core medium/heavy rare-earth controls stay in place — _materials_ (spglobal.com)
+- Traders now see the Fed as all but certain to deliver a rate hike (not a cut) at the Dec 8-9 FOMC meeting, following its Oct 28 hold despite elevated inflation — _financials_ (que.com)
 
 **Outlet reliability (learned, per theme):**
 - ajc.com (overall 0.31): financials 0.20
@@ -54,31 +55,31 @@ Net direction per theme = each outlet's call (up/down × strength) weighted by h
 ## Top 15 — likely UP (news-adjusted)
 | # | Ticker | Decision | Structural | News | Themes |
 |---|--------|---------:|-----------:|-----:|--------|
-| 1 | **PANW** | +0.63 | +0.63 | +0.00 | tech,cyber |
-| 2 | **TGT** | +0.63 | +0.63 | +0.00 | industrial_consumer |
-| 3 | **OKTA** | +0.62 | +0.62 | +0.00 | cyber |
-| 4 | **SAIC** | +0.62 | +0.62 | +0.00 | defense |
-| 5 | **TENB** | +0.61 | +0.61 | +0.00 | cyber |
-| 6 | **VRNS** | +0.61 | +0.61 | +0.00 | cyber |
-| 7 | **CRWD** | +0.60 | +0.60 | +0.00 | cyber |
-| 8 | **MPC** | +0.59 | +0.59 | +0.00 | energy |
-| 9 | **S** | +0.58 | +0.58 | +0.00 | cyber |
-| 10 | **PSX** | +0.58 | +0.58 | +0.00 | energy |
-| 11 | **VLO** | +0.58 | +0.58 | +0.00 | energy |
-| 12 | **MRNA** | +0.57 | +0.57 | +0.00 | healthcare |
-| 13 | **AMD** | +0.56 | +0.56 | +0.00 | ai,semis |
-| 14 | **DELL** | +0.56 | +0.56 | +0.00 | ai |
-| 15 | **QLYS** | +0.56 | +0.56 | +0.00 | cyber |
+| 1 | **AMD** | +0.65 | +0.56 | +0.28 | ai,semis |
+| 2 | **DELL** | +0.65 | +0.56 | +0.28 | ai |
+| 3 | **PANW** | +0.63 | +0.63 | +0.00 | tech,cyber |
+| 4 | **TGT** | +0.63 | +0.63 | +0.00 | industrial_consumer |
+| 5 | **OKTA** | +0.62 | +0.62 | +0.00 | cyber |
+| 6 | **SAIC** | +0.62 | +0.62 | +0.00 | defense |
+| 7 | **MU** | +0.61 | +0.53 | +0.28 | semis |
+| 8 | **TENB** | +0.61 | +0.61 | +0.00 | cyber |
+| 9 | **TWLO** | +0.61 | +0.52 | +0.28 | ai |
+| 10 | **VRNS** | +0.61 | +0.61 | +0.00 | cyber |
+| 11 | **MRVL** | +0.61 | +0.52 | +0.28 | semis |
+| 12 | **CRWD** | +0.60 | +0.60 | +0.00 | cyber |
+| 13 | **MPC** | +0.59 | +0.59 | +0.00 | energy |
+| 14 | **AEHR** | +0.59 | +0.50 | +0.28 | semis |
+| 15 | **S** | +0.58 | +0.58 | +0.00 | cyber |
 
 ## Bottom 8 — likely DOWN
-- SOUN -0.80 (ai)
 - JOBY -0.80 (space)
-- BBAI -0.80 (ai)
 - LAES -0.80 (quantum)
 - AVAV -0.78 (defense)
 - RGTI -0.78 (quantum)
 - QBTS -0.77 (quantum)
-- INDI -0.77 (semis)
+- KTOS -0.76 (defense)
+- ACHR -0.75 (space)
+- QUBT -0.73 (quantum)
 
 ## Dip-in-uptrend (strong long-term, pulling back now)
 - **GTLB** — 20d -22.2%, -22.2% off recent high

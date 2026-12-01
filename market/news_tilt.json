@@ -1,48 +1,54 @@
 {
   "themes": {
     "defense": 0.5,
-    "energy": 0.5,
+    "energy": 0.4,
     "materials": -0.2,
-    "semis": -0.3,
-    "ai": -0.2,
+    "ai": 0.2,
+    "semis": 0.1,
     "financials": -0.2
   },
   "events": [
     {
-      "headline": "Iran intensifies Strait of Hormuz tanker attacks even as oil prices slide on a Middle East supply glut; IRGC claims (unverified) several tankers hit by mines/projectiles over consecutive days, keeping a war-risk premium in shipping and crude",
+      "headline": "Oil rises more than 1%, Brent tops $92/bbl, as attacks resume in the Strait of Hormuz, reviving the shipping/war-risk premium even amid a backdrop of oversupply fears",
       "themes": ["defense", "energy"],
-      "source": "bairdmaritime.com",
-      "url": "https://www.bairdmaritime.com/security/markets-are-betting-on-peace-but-hormuz-ship-attacks-persist"
+      "source": "bnnbloomberg.ca",
+      "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/01/world-markets-are-mixed-after-technology-stocks-led-gains-on-wall-street/"
     },
     {
-      "headline": "US Commerce/BIS tightens AI chip export rules, adding Malaysia, Singapore, Indonesia, Thailand and Brazil to a licensing-required list to stop Chinese firms getting remote/offshore access to advanced Nvidia-class chips, ahead of a Trump-Xi meeting",
+      "headline": "OPEC+'s Nov 29 ministerial meeting ends with no 2027 production-quota decision (punted to June 2027) amid Iraq/Kazakhstan capacity disputes; Q1 2027 quotas reportedly held unchanged, with analysts flagging a brewing supply surplus",
+      "themes": ["energy"],
+      "source": "ogj.com",
+      "url": "https://www.ogj.com/general-interest/economics-markets/news/55421942/opec-defers-2027-output-decision-amid-production-capacity-disputes"
+    },
+    {
+      "headline": "Russia and Ukraine trade massive drone barrages killing at least 4, even as US-mediated peace talks continue; no breakthrough, next Abu Dhabi round not expected before next week",
+      "themes": ["defense"],
+      "source": "pbs.org",
+      "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-hold-nearly-4-hours-of-u-s-mediated-talks-in-abu-dhabi"
+    },
+    {
+      "headline": "Nvidia rallies and AI/tech stocks lead a Wall Street rebound to start December after Trump reportedly floated (via Semafor, no direct talks confirmed) the idea of a US government stake in Nvidia",
+      "themes": ["ai", "semis"],
+      "source": "bloomberg.com",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates"
+    },
+    {
+      "headline": "Nvidia expands export-control and chip-tracking programs (Fleet Intelligence, covering 100,000+ datacenter GPUs) as CEO Jensen Huang heads to Congress this week to testify on China chip supply issues; separately, reports of AI chip rental rates falling up to 40% in two weeks raise demand-softness concerns",
       "themes": ["semis", "ai"],
-      "source": "newkerala.com",
-      "url": "https://www.newkerala.com/news/a/us-tightens-ai-chip-export-restrictions-ahead-trumps-729.htm"
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
     },
     {
-      "headline": "China's Ministry of Commerce extends its suspension of expanded rare-earth/lithium-battery/graphite export controls from Nov 10 to Jan 10 2027 as part of the US-China trade truce, easing the near-term scarcity premium for Western/non-China critical-minerals producers",
+      "headline": "China's extension of its rare-earth/lithium/graphite export-control suspension (through Jan 10, 2027, under the US-China trade truce) remains in force, continuing to ease the near-term scarcity premium for non-China critical-minerals producers even as core medium/heavy rare-earth controls stay in place",
       "themes": ["materials"],
       "source": "spglobal.com",
       "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027"
     },
     {
-      "headline": "Federal Reserve holds its benchmark rate steady on Oct 28 despite elevated (~3.7%) inflation and gives little signal on its next move; markets now price ~85% odds of a hike (not a cut) at the Dec 8-9 meeting",
+      "headline": "Traders now see the Fed as all but certain to deliver a rate hike (not a cut) at the Dec 8-9 FOMC meeting, following its Oct 28 hold despite elevated inflation",
       "themes": ["financials"],
-      "source": "ajc.com",
-      "url": "https://www.ajc.com/news/2026/10/federal-reserve-keeps-rates-unchanged-despite-elevated-inflation-gives-little-signal-of-next-move/"
-    },
-    {
-      "headline": "US-mediated Russia-Ukraine talks in Abu Dhabi (first direct round in 9 months) and a follow-up Moscow meeting with Putin yield little progress; Kremlin holds firm on Donbas/territorial demands and disputes European participation in the next round",
-      "themes": ["defense"],
-      "source": "prio.org",
-      "url": "https://www.prio.org/comments/1933"
-    },
-    {
-      "headline": "AI-stock selloff and partial rebound in the Nasdaq/chip complex in mid-November amid doubts about peak AI capex spending and fallout from an Nvidia-related controversy, underscoring elevated volatility in AI-linked equities",
-      "themes": ["ai"],
-      "source": "axios.com",
-      "url": "https://axios.com/2026/11/10/ai-stocks-nvidia-broadcom"
+      "source": "que.com",
+      "url": "https://que.com/december-opens-with-a-rebound-ai-stocks-lead-wall-streets-recovery-after-a-bruising-november/"
     }
   ]
 }
