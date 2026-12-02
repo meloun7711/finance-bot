@@ -1,54 +1,55 @@
 {
-  "themes": {
-    "defense": 0.5,
-    "energy": 0.4,
-    "materials": -0.2,
-    "ai": 0.2,
-    "semis": 0.1,
-    "financials": -0.2
-  },
+  "as_of": "2026-12-02",
   "events": [
     {
-      "headline": "Oil rises more than 1%, Brent tops $92/bbl, as attacks resume in the Strait of Hormuz, reviving the shipping/war-risk premium even amid a backdrop of oversupply fears",
-      "themes": ["defense", "energy"],
-      "source": "bnnbloomberg.ca",
-      "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/01/world-markets-are-mixed-after-technology-stocks-led-gains-on-wall-street/"
+      "headline": "Iran-linked mine strikes hit three tankers in the Strait of Hormuz; Brent rises to ~$95-96/bbl and WTI to ~$86-87 as Mideast loadings reportedly collapse to ~9m bpd from ~23m bpd in mid-October",
+      "source": "brecorder.com",
+      "url": "https://www.brecorder.com/news/40451697/oil-prices-rise-about-1-on-shipping-attacks-in-strait-of-hormuz",
+      "calls": [
+        {"theme": "energy", "dir": "up", "strength": "strong"},
+        {"theme": "defense", "dir": "up", "strength": "moderate"}
+      ]
     },
     {
-      "headline": "OPEC+'s Nov 29 ministerial meeting ends with no 2027 production-quota decision (punted to June 2027) amid Iraq/Kazakhstan capacity disputes; Q1 2027 quotas reportedly held unchanged, with analysts flagging a brewing supply surplus",
-      "themes": ["energy"],
-      "source": "ogj.com",
-      "url": "https://www.ogj.com/general-interest/economics-markets/news/55421942/opec-defers-2027-output-decision-amid-production-capacity-disputes"
+      "headline": "OPEC+ defers its 2027 production-quota baselines to a June 2027 meeting, with Saudi Arabia, Russia and five other members seeking independent capacity reviews first, leaving near-term supply increases on hold",
+      "source": "finance.biggo.com",
+      "url": "https://finance.biggo.com/news/fa720dfe-f89c-4126-9c3b-8032782d043d",
+      "calls": [
+        {"theme": "energy", "dir": "up", "strength": "mild"}
+      ]
     },
     {
-      "headline": "Russia and Ukraine trade massive drone barrages killing at least 4, even as US-mediated peace talks continue; no breakthrough, next Abu Dhabi round not expected before next week",
-      "themes": ["defense"],
-      "source": "pbs.org",
-      "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-hold-nearly-4-hours-of-u-s-mediated-talks-in-abu-dhabi"
+      "headline": "Russia-Ukraine peace track stalls: Rubio says talks have 'not been fruitful to this point' (Dec 1), Kremlin's Peskov still hopes for a trilateral round by year-end but no date set, while envoy Kushner's claim of 'positive progress' to the Senate is disputed - sources conflict",
+      "source": "euromaidanpress.com",
+      "url": "https://euromaidanpress.com/2026/12/02/us-and-europe-work-on-peace-concepts-for-moscow-as-senators-push-back-on-kushner-and-witkoff/",
+      "calls": [
+        {"theme": "defense", "dir": "up", "strength": "moderate"}
+      ]
     },
     {
-      "headline": "Nvidia rallies and AI/tech stocks lead a Wall Street rebound to start December after Trump reportedly floated (via Semafor, no direct talks confirmed) the idea of a US government stake in Nvidia",
-      "themes": ["ai", "semis"],
-      "source": "bloomberg.com",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates"
+      "headline": "Nvidia CEO Jensen Huang gives 11+ hour closed-door House testimony (Dec 1) defending China chip-export compliance; lawmakers call it 'willful blindness' on national-security risk and Nvidia announces a new chief compliance officer - a political/regulatory overhang even as AI/chip stocks had rallied into the hearing",
+      "source": "npr.org",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+      "calls": [
+        {"theme": "semis", "dir": "down", "strength": "moderate"},
+        {"theme": "ai", "dir": "down", "strength": "mild"}
+      ]
     },
     {
-      "headline": "Nvidia expands export-control and chip-tracking programs (Fleet Intelligence, covering 100,000+ datacenter GPUs) as CEO Jensen Huang heads to Congress this week to testify on China chip supply issues; separately, reports of AI chip rental rates falling up to 40% in two weeks raise demand-softness concerns",
-      "themes": ["semis", "ai"],
-      "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
-    },
-    {
-      "headline": "China's extension of its rare-earth/lithium/graphite export-control suspension (through Jan 10, 2027, under the US-China trade truce) remains in force, continuing to ease the near-term scarcity premium for non-China critical-minerals producers even as core medium/heavy rare-earth controls stay in place",
-      "themes": ["materials"],
+      "headline": "China's Ministry of Commerce confirms its suspension of expanded rare-earth/lithium-battery/graphite export controls (from the Oct 2025 truce) now runs to Jan 10, 2027, continuing to ease the near-term scarcity premium even though China still controls ~90% of global rare-earth processing",
       "source": "spglobal.com",
-      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027"
+      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027",
+      "calls": [
+        {"theme": "materials", "dir": "down", "strength": "moderate"}
+      ]
     },
     {
-      "headline": "Traders now see the Fed as all but certain to deliver a rate hike (not a cut) at the Dec 8-9 FOMC meeting, following its Oct 28 hold despite elevated inflation",
-      "themes": ["financials"],
-      "source": "que.com",
-      "url": "https://que.com/december-opens-with-a-rebound-ai-stocks-lead-wall-streets-recovery-after-a-bruising-november/"
+      "headline": "Markets price a Fed rate hike as all-but-certain at the Dec 8-9 FOMC meeting (CME FedWatch ~99% per late-Nov data), with October inflation running 3.8% y/y and Gov. Waller floating a possible 50bp move",
+      "source": "forbes.com",
+      "url": "https://www.forbes.com/sites/simonmoore/2026/11/30/fed-rate-hike-on-december-9-firmly-expected/",
+      "calls": [
+        {"theme": "financials", "dir": "down", "strength": "strong"}
+      ]
     }
   ]
 }

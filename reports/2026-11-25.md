@@ -7,21 +7,20 @@ Net direction per theme = each outlet's call (up/down × strength) weighted by h
 
 | Theme | Net tilt | Applied (×0.30) |
 |-------|---------:|----------------:|
-| ai | +0.28 | +0.084 |
-| semis | +0.28 | +0.084 |
-| defense | +0.00 | +0.000 |
 | energy | +0.00 | +0.000 |
+| defense | +0.00 | +0.000 |
+| semis | +0.00 | +0.000 |
+| ai | +0.00 | +0.000 |
 | materials | +0.00 | +0.000 |
 | financials | +0.00 | +0.000 |
 
 **Headlines (outlet → calls):**
-- Oil rises more than 1%, Brent tops $92/bbl, as attacks resume in the Strait of Hormuz, reviving the shipping/war-risk premium even amid a backdrop of oversupply fears — _defense, energy_ (bnnbloomberg.ca)
-- OPEC+'s Nov 29 ministerial meeting ends with no 2027 production-quota decision (punted to June 2027) amid Iraq/Kazakhstan capacity disputes; Q1 2027 quotas reportedly held unchanged, with analysts flagging a brewing supply surplus — _energy_ (ogj.com)
-- Russia and Ukraine trade massive drone barrages killing at least 4, even as US-mediated peace talks continue; no breakthrough, next Abu Dhabi round not expected before next week — _defense_ (pbs.org)
-- Nvidia rallies and AI/tech stocks lead a Wall Street rebound to start December after Trump reportedly floated (via Semafor, no direct talks confirmed) the idea of a US government stake in Nvidia — _ai, semis_ (bloomberg.com)
-- Nvidia expands export-control and chip-tracking programs (Fleet Intelligence, covering 100,000+ datacenter GPUs) as CEO Jensen Huang heads to Congress this week to testify on China chip supply issues; separately, reports of AI chip rental rates falling up to 40% in two weeks raise demand-softness concerns — _semis, ai_ (cnbc.com)
-- China's extension of its rare-earth/lithium/graphite export-control suspension (through Jan 10, 2027, under the US-China trade truce) remains in force, continuing to ease the near-term scarcity premium for non-China critical-minerals producers even as core medium/heavy rare-earth controls stay in place — _materials_ (spglobal.com)
-- Traders now see the Fed as all but certain to deliver a rate hike (not a cut) at the Dec 8-9 FOMC meeting, following its Oct 28 hold despite elevated inflation — _financials_ (que.com)
+- Iran-linked mine strikes hit three tankers in the Strait of Hormuz; Brent rises to ~$95-96/bbl and WTI to ~$86-87 as Mideast loadings reportedly collapse to ~9m bpd from ~23m bpd in mid-October — _energy up/strong, defense up/moderate_ (brecorder.com)
+- OPEC+ defers its 2027 production-quota baselines to a June 2027 meeting, with Saudi Arabia, Russia and five other members seeking independent capacity reviews first, leaving near-term supply increases on hold — _energy up/mild_ (finance.biggo.com)
+- Russia-Ukraine peace track stalls: Rubio says talks have 'not been fruitful to this point' (Dec 1), Kremlin's Peskov still hopes for a trilateral round by year-end but no date set, while envoy Kushner's claim of 'positive progress' to the Senate is disputed - sources conflict — _defense up/moderate_ (euromaidanpress.com)
+- Nvidia CEO Jensen Huang gives 11+ hour closed-door House testimony (Dec 1) defending China chip-export compliance; lawmakers call it 'willful blindness' on national-security risk and Nvidia announces a new chief compliance officer - a political/regulatory overhang even as AI/chip stocks had rallied into the hearing — _semis down/moderate, ai down/mild_ (npr.org)
+- China's Ministry of Commerce confirms its suspension of expanded rare-earth/lithium-battery/graphite export controls (from the Oct 2025 truce) now runs to Jan 10, 2027, continuing to ease the near-term scarcity premium even though China still controls ~90% of global rare-earth processing — _materials down/moderate_ (spglobal.com)
+- Markets price a Fed rate hike as all-but-certain at the Dec 8-9 FOMC meeting (CME FedWatch ~99% per late-Nov data), with October inflation running 3.8% y/y and Gov. Waller floating a possible 50bp move — _financials down/strong_ (forbes.com)
 
 **Outlet reliability (learned, per theme):**
 - ajc.com (overall 0.31): financials 0.20
@@ -55,31 +54,31 @@ Net direction per theme = each outlet's call (up/down × strength) weighted by h
 ## Top 15 — likely UP (news-adjusted)
 | # | Ticker | Decision | Structural | News | Themes |
 |---|--------|---------:|-----------:|-----:|--------|
-| 1 | **AMD** | +0.65 | +0.56 | +0.28 | ai,semis |
-| 2 | **DELL** | +0.65 | +0.56 | +0.28 | ai |
-| 3 | **PANW** | +0.63 | +0.63 | +0.00 | tech,cyber |
-| 4 | **TGT** | +0.63 | +0.63 | +0.00 | industrial_consumer |
-| 5 | **OKTA** | +0.62 | +0.62 | +0.00 | cyber |
-| 6 | **SAIC** | +0.62 | +0.62 | +0.00 | defense |
-| 7 | **MU** | +0.61 | +0.53 | +0.28 | semis |
-| 8 | **TENB** | +0.61 | +0.61 | +0.00 | cyber |
-| 9 | **TWLO** | +0.61 | +0.52 | +0.28 | ai |
-| 10 | **VRNS** | +0.61 | +0.61 | +0.00 | cyber |
-| 11 | **MRVL** | +0.61 | +0.52 | +0.28 | semis |
-| 12 | **CRWD** | +0.60 | +0.60 | +0.00 | cyber |
-| 13 | **MPC** | +0.59 | +0.59 | +0.00 | energy |
-| 14 | **AEHR** | +0.59 | +0.50 | +0.28 | semis |
-| 15 | **S** | +0.58 | +0.58 | +0.00 | cyber |
+| 1 | **PANW** | +0.63 | +0.63 | +0.00 | tech,cyber |
+| 2 | **TGT** | +0.63 | +0.63 | +0.00 | industrial_consumer |
+| 3 | **OKTA** | +0.62 | +0.62 | +0.00 | cyber |
+| 4 | **SAIC** | +0.62 | +0.62 | +0.00 | defense |
+| 5 | **TENB** | +0.61 | +0.61 | +0.00 | cyber |
+| 6 | **VRNS** | +0.61 | +0.61 | +0.00 | cyber |
+| 7 | **CRWD** | +0.60 | +0.60 | +0.00 | cyber |
+| 8 | **MPC** | +0.59 | +0.59 | +0.00 | energy |
+| 9 | **S** | +0.58 | +0.58 | +0.00 | cyber |
+| 10 | **PSX** | +0.58 | +0.58 | +0.00 | energy |
+| 11 | **VLO** | +0.58 | +0.58 | +0.00 | energy |
+| 12 | **MRNA** | +0.57 | +0.57 | +0.00 | healthcare |
+| 13 | **AMD** | +0.56 | +0.56 | +0.00 | ai,semis |
+| 14 | **DELL** | +0.56 | +0.56 | +0.00 | ai |
+| 15 | **QLYS** | +0.56 | +0.56 | +0.00 | cyber |
 
 ## Bottom 8 — likely DOWN
+- SOUN -0.80 (ai)
 - JOBY -0.80 (space)
+- BBAI -0.80 (ai)
 - LAES -0.80 (quantum)
 - AVAV -0.78 (defense)
 - RGTI -0.78 (quantum)
 - QBTS -0.77 (quantum)
-- KTOS -0.76 (defense)
-- ACHR -0.75 (space)
-- QUBT -0.73 (quantum)
+- INDI -0.77 (semis)
 
 ## Dip-in-uptrend (strong long-term, pulling back now)
 - **GTLB** — 20d -22.2%, -22.2% off recent high
