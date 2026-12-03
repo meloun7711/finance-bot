@@ -1,55 +1,48 @@
 {
-  "as_of": "2026-12-02",
+  "themes": {
+    "defense": 0.5,
+    "energy": 0.35,
+    "materials": 0.3,
+    "ai": -0.4,
+    "semis": -0.4,
+    "financials": 0.25
+  },
   "events": [
     {
-      "headline": "Iran-linked mine strikes hit three tankers in the Strait of Hormuz; Brent rises to ~$95-96/bbl and WTI to ~$86-87 as Mideast loadings reportedly collapse to ~9m bpd from ~23m bpd in mid-October",
-      "source": "brecorder.com",
-      "url": "https://www.brecorder.com/news/40451697/oil-prices-rise-about-1-on-shipping-attacks-in-strait-of-hormuz",
-      "calls": [
-        {"theme": "energy", "dir": "up", "strength": "strong"},
-        {"theme": "defense", "dir": "up", "strength": "moderate"}
-      ]
+      "headline": "Iranian tankers hit by sea mines in Strait of Hormuz; Brent spikes toward $95-96 on shipping-attack fears",
+      "themes": ["defense", "energy"],
+      "source": "timesofisrael.com",
+      "url": "https://www.timesofisrael.com/liveblog-december-02-2026/"
     },
     {
-      "headline": "OPEC+ defers its 2027 production-quota baselines to a June 2027 meeting, with Saudi Arabia, Russia and five other members seeking independent capacity reviews first, leaving near-term supply increases on hold",
-      "source": "finance.biggo.com",
-      "url": "https://finance.biggo.com/news/fa720dfe-f89c-4126-9c3b-8032782d043d",
-      "calls": [
-        {"theme": "energy", "dir": "up", "strength": "mild"}
-      ]
+      "headline": "Saudi Arabia and Qatar sign new defense cooperation agreement",
+      "themes": ["defense"],
+      "source": "timesofisrael.com",
+      "url": "https://www.timesofisrael.com/liveblog-december-02-2026/"
     },
     {
-      "headline": "Russia-Ukraine peace track stalls: Rubio says talks have 'not been fruitful to this point' (Dec 1), Kremlin's Peskov still hopes for a trilateral round by year-end but no date set, while envoy Kushner's claim of 'positive progress' to the Senate is disputed - sources conflict",
-      "source": "euromaidanpress.com",
-      "url": "https://euromaidanpress.com/2026/12/02/us-and-europe-work-on-peace-concepts-for-moscow-as-senators-push-back-on-kushner-and-witkoff/",
-      "calls": [
-        {"theme": "defense", "dir": "up", "strength": "moderate"}
-      ]
+      "headline": "Oil prices ease but remain supply-risk elevated after Hormuz tensions; WTI down ~1.75% Dec 3 but Goldman lifts December forecast to $105/bbl",
+      "themes": ["energy"],
+      "source": "tradingeconomics.com",
+      "url": "https://tradingeconomics.com/commodity/crude-oil"
     },
     {
-      "headline": "Nvidia CEO Jensen Huang gives 11+ hour closed-door House testimony (Dec 1) defending China chip-export compliance; lawmakers call it 'willful blindness' on national-security risk and Nvidia announces a new chief compliance officer - a political/regulatory overhang even as AI/chip stocks had rallied into the hearing",
-      "source": "npr.org",
-      "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
-      "calls": [
-        {"theme": "semis", "dir": "down", "strength": "moderate"},
-        {"theme": "ai", "dir": "down", "strength": "mild"}
-      ]
+      "headline": "Nvidia CEO Jensen Huang tells Congress some AI chips were diverted to China; lawmakers accuse Nvidia of 'willful blindness', DOJ subpoenas reported, NVDA shares fall and drag Nasdaq lower",
+      "themes": ["ai", "semis"],
+      "source": "finance.yahoo.com",
+      "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-says-nvidia-ai-040620540.html"
     },
     {
-      "headline": "China's Ministry of Commerce confirms its suspension of expanded rare-earth/lithium-battery/graphite export controls (from the Oct 2025 truce) now runs to Jan 10, 2027, continuing to ease the near-term scarcity premium even though China still controls ~90% of global rare-earth processing",
-      "source": "spglobal.com",
-      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027",
-      "calls": [
-        {"theme": "materials", "dir": "down", "strength": "moderate"}
-      ]
+      "headline": "China's suspension of October 2025 rare-earth export controls lapsed November 10 with no extension published, reinstating tighter licensing on rare-earth and battery material exports",
+      "themes": ["materials"],
+      "source": "techtimes.com",
+      "url": "https://www.techtimes.com/articles/330288/20261109/china-rare-earth-export-controls-pause-ends-tuesday-law-beijing-has-published-no-extension.htm"
     },
     {
-      "headline": "Markets price a Fed rate hike as all-but-certain at the Dec 8-9 FOMC meeting (CME FedWatch ~99% per late-Nov data), with October inflation running 3.8% y/y and Gov. Waller floating a possible 50bp move",
-      "source": "forbes.com",
-      "url": "https://www.forbes.com/sites/simonmoore/2026/11/30/fed-rate-hike-on-december-9-firmly-expected/",
-      "calls": [
-        {"theme": "financials", "dir": "down", "strength": "strong"}
-      ]
+      "headline": "10-year Treasury yield climbs to 5.06% amid elevated inflation, with markets bracing for a possible Fed hike at the Dec 9-10 FOMC meeting",
+      "themes": ["financials"],
+      "source": "fool.com",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-jumps-more-than-300-points-as-tech-stocks-slide-is-wall-street-rotating-away-from-ai/"
     }
   ]
 }

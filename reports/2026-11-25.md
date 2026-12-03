@@ -7,20 +7,20 @@ Net direction per theme = each outlet's call (up/down × strength) weighted by h
 
 | Theme | Net tilt | Applied (×0.30) |
 |-------|---------:|----------------:|
-| energy | +0.00 | +0.000 |
+| ai | -0.08 | -0.024 |
+| semis | -0.08 | -0.024 |
+| financials | +0.03 | +0.010 |
 | defense | +0.00 | +0.000 |
-| semis | +0.00 | +0.000 |
-| ai | +0.00 | +0.000 |
+| energy | +0.00 | +0.000 |
 | materials | +0.00 | +0.000 |
-| financials | +0.00 | +0.000 |
 
 **Headlines (outlet → calls):**
-- Iran-linked mine strikes hit three tankers in the Strait of Hormuz; Brent rises to ~$95-96/bbl and WTI to ~$86-87 as Mideast loadings reportedly collapse to ~9m bpd from ~23m bpd in mid-October — _energy up/strong, defense up/moderate_ (brecorder.com)
-- OPEC+ defers its 2027 production-quota baselines to a June 2027 meeting, with Saudi Arabia, Russia and five other members seeking independent capacity reviews first, leaving near-term supply increases on hold — _energy up/mild_ (finance.biggo.com)
-- Russia-Ukraine peace track stalls: Rubio says talks have 'not been fruitful to this point' (Dec 1), Kremlin's Peskov still hopes for a trilateral round by year-end but no date set, while envoy Kushner's claim of 'positive progress' to the Senate is disputed - sources conflict — _defense up/moderate_ (euromaidanpress.com)
-- Nvidia CEO Jensen Huang gives 11+ hour closed-door House testimony (Dec 1) defending China chip-export compliance; lawmakers call it 'willful blindness' on national-security risk and Nvidia announces a new chief compliance officer - a political/regulatory overhang even as AI/chip stocks had rallied into the hearing — _semis down/moderate, ai down/mild_ (npr.org)
-- China's Ministry of Commerce confirms its suspension of expanded rare-earth/lithium-battery/graphite export controls (from the Oct 2025 truce) now runs to Jan 10, 2027, continuing to ease the near-term scarcity premium even though China still controls ~90% of global rare-earth processing — _materials down/moderate_ (spglobal.com)
-- Markets price a Fed rate hike as all-but-certain at the Dec 8-9 FOMC meeting (CME FedWatch ~99% per late-Nov data), with October inflation running 3.8% y/y and Gov. Waller floating a possible 50bp move — _financials down/strong_ (forbes.com)
+- Iranian tankers hit by sea mines in Strait of Hormuz; Brent spikes toward $95-96 on shipping-attack fears — _defense, energy_ (timesofisrael.com)
+- Saudi Arabia and Qatar sign new defense cooperation agreement — _defense_ (timesofisrael.com)
+- Oil prices ease but remain supply-risk elevated after Hormuz tensions; WTI down ~1.75% Dec 3 but Goldman lifts December forecast to $105/bbl — _energy_ (tradingeconomics.com)
+- Nvidia CEO Jensen Huang tells Congress some AI chips were diverted to China; lawmakers accuse Nvidia of 'willful blindness', DOJ subpoenas reported, NVDA shares fall and drag Nasdaq lower — _ai, semis_ (finance.yahoo.com)
+- China's suspension of October 2025 rare-earth export controls lapsed November 10 with no extension published, reinstating tighter licensing on rare-earth and battery material exports — _materials_ (techtimes.com)
+- 10-year Treasury yield climbs to 5.06% amid elevated inflation, with markets bracing for a possible Fed hike at the Dec 9-10 FOMC meeting — _financials_ (fool.com)
 
 **Outlet reliability (learned, per theme):**
 - ajc.com (overall 0.31): financials 0.20
@@ -66,19 +66,19 @@ Net direction per theme = each outlet's call (up/down × strength) weighted by h
 | 10 | **PSX** | +0.58 | +0.58 | +0.00 | energy |
 | 11 | **VLO** | +0.58 | +0.58 | +0.00 | energy |
 | 12 | **MRNA** | +0.57 | +0.57 | +0.00 | healthcare |
-| 13 | **AMD** | +0.56 | +0.56 | +0.00 | ai,semis |
-| 14 | **DELL** | +0.56 | +0.56 | +0.00 | ai |
-| 15 | **QLYS** | +0.56 | +0.56 | +0.00 | cyber |
+| 13 | **QLYS** | +0.56 | +0.56 | +0.00 | cyber |
+| 14 | **FTNT** | +0.56 | +0.56 | +0.00 | cyber |
+| 15 | **QMCO** | +0.54 | +0.54 | +0.00 | quantum |
 
 ## Bottom 8 — likely DOWN
-- SOUN -0.80 (ai)
+- SOUN -0.82 (ai)
+- BBAI -0.82 (ai)
 - JOBY -0.80 (space)
-- BBAI -0.80 (ai)
 - LAES -0.80 (quantum)
+- INDI -0.79 (semis)
 - AVAV -0.78 (defense)
 - RGTI -0.78 (quantum)
 - QBTS -0.77 (quantum)
-- INDI -0.77 (semis)
 
 ## Dip-in-uptrend (strong long-term, pulling back now)
 - **GTLB** — 20d -22.2%, -22.2% off recent high
