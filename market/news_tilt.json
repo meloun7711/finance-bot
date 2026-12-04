@@ -1,48 +1,38 @@
 {
   "themes": {
-    "defense": 0.5,
-    "energy": 0.35,
-    "materials": 0.3,
-    "ai": -0.4,
-    "semis": -0.4,
-    "financials": 0.25
+    "ai": -0.5,
+    "semis": -0.5,
+    "cyber": 0.3,
+    "financials": 0.2
   },
   "events": [
     {
-      "headline": "Iranian tankers hit by sea mines in Strait of Hormuz; Brent spikes toward $95-96 on shipping-attack fears",
-      "themes": ["defense", "energy"],
-      "source": "timesofisrael.com",
-      "url": "https://www.timesofisrael.com/liveblog-december-02-2026/"
+      "headline": "WSJ reports OpenAI missed internal revenue/user growth targets; shares of AI-infrastructure plays (Oracle, CoreWeave) slide and Nvidia falls ~4% in Dec 4 premarket, dragging Asian semis (Kospi down as much as 5.3%) amid broader AI-bubble fears",
+      "themes": ["ai", "semis"],
+      "source": "finance.yahoo.com",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
     },
     {
-      "headline": "Saudi Arabia and Qatar sign new defense cooperation agreement",
-      "themes": ["defense"],
-      "source": "timesofisrael.com",
-      "url": "https://www.timesofisrael.com/liveblog-december-02-2026/"
-    },
-    {
-      "headline": "Oil prices ease but remain supply-risk elevated after Hormuz tensions; WTI down ~1.75% Dec 3 but Goldman lifts December forecast to $105/bbl",
-      "themes": ["energy"],
-      "source": "tradingeconomics.com",
-      "url": "https://tradingeconomics.com/commodity/crude-oil"
-    },
-    {
-      "headline": "Nvidia CEO Jensen Huang tells Congress some AI chips were diverted to China; lawmakers accuse Nvidia of 'willful blindness', DOJ subpoenas reported, NVDA shares fall and drag Nasdaq lower",
+      "headline": "Nvidia CEO Jensen Huang faces Congressional scrutiny after reports some AI chips were diverted to China; DOJ subpoena reports add pressure on NVDA and semis sentiment",
       "themes": ["ai", "semis"],
       "source": "finance.yahoo.com",
       "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-says-nvidia-ai-040620540.html"
     },
     {
-      "headline": "China's suspension of October 2025 rare-earth export controls lapsed November 10 with no extension published, reinstating tighter licensing on rare-earth and battery material exports",
-      "themes": ["materials"],
-      "source": "techtimes.com",
-      "url": "https://www.techtimes.com/articles/330288/20261109/china-rare-earth-export-controls-pause-ends-tuesday-law-beijing-has-published-no-extension.htm"
+      "headline": "Cybersecurity stocks (Rapid7, Tenable, Varonis and peers) rally a day after a government encryption-vulnerability warning",
+      "themes": ["cyber"],
+      "source": "stocktitan.net",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026"
     },
     {
-      "headline": "10-year Treasury yield climbs to 5.06% amid elevated inflation, with markets bracing for a possible Fed hike at the Dec 9-10 FOMC meeting",
+      "headline": "Delayed November jobs report shows a surprisingly soft labor market, lifting odds of a Fed rate cut at the Dec 9-10 FOMC meeting",
       "themes": ["financials"],
-      "source": "fool.com",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-jumps-more-than-300-points-as-tech-stocks-slide-is-wall-street-rotating-away-from-ai/"
+      "source": "finance.yahoo.com",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
     }
+  ],
+  "discarded_as_unverified": [
+    "Iranian IRGC claims of tanker mine strikes near the Strait of Hormuz (Dec 1) are disputed by US CENTCOM as false; treated as unverified single-source rumor and excluded from defense/energy tilt.",
+    "Prior-run claim that China's rare-earth export-control pause lapsed Nov 10 with no extension is incorrect: Reuters/SCMP/The National report China extended the pause by two months on Nov 9, 2026. Materials left at neutral given no clear fresh price-moving event."
   ]
 }

@@ -9,18 +9,14 @@ Net direction per theme = each outlet's call (up/down × strength) weighted by h
 |-------|---------:|----------------:|
 | ai | -0.08 | -0.024 |
 | semis | -0.08 | -0.024 |
-| financials | +0.03 | +0.010 |
-| defense | +0.00 | +0.000 |
-| energy | +0.00 | +0.000 |
-| materials | +0.00 | +0.000 |
+| financials | +0.06 | +0.018 |
+| cyber | +0.00 | +0.000 |
 
 **Headlines (outlet → calls):**
-- Iranian tankers hit by sea mines in Strait of Hormuz; Brent spikes toward $95-96 on shipping-attack fears — _defense, energy_ (timesofisrael.com)
-- Saudi Arabia and Qatar sign new defense cooperation agreement — _defense_ (timesofisrael.com)
-- Oil prices ease but remain supply-risk elevated after Hormuz tensions; WTI down ~1.75% Dec 3 but Goldman lifts December forecast to $105/bbl — _energy_ (tradingeconomics.com)
-- Nvidia CEO Jensen Huang tells Congress some AI chips were diverted to China; lawmakers accuse Nvidia of 'willful blindness', DOJ subpoenas reported, NVDA shares fall and drag Nasdaq lower — _ai, semis_ (finance.yahoo.com)
-- China's suspension of October 2025 rare-earth export controls lapsed November 10 with no extension published, reinstating tighter licensing on rare-earth and battery material exports — _materials_ (techtimes.com)
-- 10-year Treasury yield climbs to 5.06% amid elevated inflation, with markets bracing for a possible Fed hike at the Dec 9-10 FOMC meeting — _financials_ (fool.com)
+- WSJ reports OpenAI missed internal revenue/user growth targets; shares of AI-infrastructure plays (Oracle, CoreWeave) slide and Nvidia falls ~4% in Dec 4 premarket, dragging Asian semis (Kospi down as much as 5.3%) amid broader AI-bubble fears — _ai, semis_ (finance.yahoo.com)
+- Nvidia CEO Jensen Huang faces Congressional scrutiny after reports some AI chips were diverted to China; DOJ subpoena reports add pressure on NVDA and semis sentiment — _ai, semis_ (finance.yahoo.com)
+- Cybersecurity stocks (Rapid7, Tenable, Varonis and peers) rally a day after a government encryption-vulnerability warning — _cyber_ (stocktitan.net)
+- Delayed November jobs report shows a surprisingly soft labor market, lifting odds of a Fed rate cut at the Dec 9-10 FOMC meeting — _financials_ (finance.yahoo.com)
 
 **Outlet reliability (learned, per theme):**
 - ajc.com (overall 0.31): financials 0.20
