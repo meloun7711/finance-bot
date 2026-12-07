@@ -7,16 +7,19 @@ Net direction per theme = each outlet's call (up/down × strength) weighted by h
 
 | Theme | Net tilt | Applied (×0.30) |
 |-------|---------:|----------------:|
-| ai | -0.08 | -0.024 |
-| semis | -0.08 | -0.024 |
+| ai | -0.34 | -0.103 |
+| semis | -0.34 | -0.103 |
 | financials | +0.06 | +0.018 |
-| cyber | +0.00 | +0.000 |
+| energy | +0.00 | +0.000 |
+| materials | +0.00 | +0.000 |
 
 **Headlines (outlet → calls):**
-- WSJ reports OpenAI missed internal revenue/user growth targets; shares of AI-infrastructure plays (Oracle, CoreWeave) slide and Nvidia falls ~4% in Dec 4 premarket, dragging Asian semis (Kospi down as much as 5.3%) amid broader AI-bubble fears — _ai, semis_ (finance.yahoo.com)
-- Nvidia CEO Jensen Huang faces Congressional scrutiny after reports some AI chips were diverted to China; DOJ subpoena reports add pressure on NVDA and semis sentiment — _ai, semis_ (finance.yahoo.com)
-- Cybersecurity stocks (Rapid7, Tenable, Varonis and peers) rally a day after a government encryption-vulnerability warning — _cyber_ (stocktitan.net)
-- Delayed November jobs report shows a surprisingly soft labor market, lifting odds of a Fed rate cut at the Dec 9-10 FOMC meeting — _financials_ (finance.yahoo.com)
+- Nvidia shares fall sharply (reports range ~4-8%) and drag Broadcom, Oracle, AMD after a WSJ report that OpenAI's annualized revenue stalled near $50B, nearly 20% below internal targets, reviving AI-capex return worries — _ai down/strong, semis down/strong_ (finance.yahoo.com)
+- Nasdaq futures fall as Nvidia is pressured again on Dec 6, with Tesla also weak after its SpaceX merger talks were called off; AI-bubble jitters persist into the week of Jensen Huang's classified House Intelligence hearing — _ai down/moderate, semis down/moderate_ (cnbc.com)
+- Nvidia CEO Jensen Huang testifies to the Senate Banking Committee that AI chips reached China via a 'complicated supply chain,' intensifying Congressional push (AI Overwatch Act, Chip Security Act) for tighter export controls on NVDA/semis — _ai down/moderate, semis down/moderate_ (cnbc.com)
+- OPEC+ pauses planned output hikes beyond December amid supply-glut fears, with Brent/WTI sliding toward multi-month lows and the UAE's OPEC/OPEC+ exit adding to uncertainty — _energy down/moderate_ (khaleejtimes.com)
+- US reportedly moves to allow some Chinese-origin critical minerals despite the Pentagon's Jan 2027 ban deadline, easing the scarcity premium domestic rare-earth producers (e.g., MP Materials) had been pricing in — _materials down/mild_ (mining.com)
+- Markets brace for a widely-expected 25bp Fed rate hike at the Dec 8-9 FOMC meeting (CME FedWatch ~95%), lifting the target range toward 4.00-4.25% and supporting bank net-interest-margin outlook even as a weak Nov jobs report complicates the path beyond December — _financials up/mild_ (finance.yahoo.com)
 
 **Outlet reliability (learned, per theme):**
 - ajc.com (overall 0.31): financials 0.20
@@ -67,11 +70,11 @@ Net direction per theme = each outlet's call (up/down × strength) weighted by h
 | 15 | **QMCO** | +0.54 | +0.54 | +0.00 | quantum |
 
 ## Bottom 8 — likely DOWN
-- SOUN -0.82 (ai)
-- BBAI -0.82 (ai)
+- SOUN -0.90 (ai)
+- BBAI -0.90 (ai)
+- INDI -0.87 (semis)
 - JOBY -0.80 (space)
 - LAES -0.80 (quantum)
-- INDI -0.79 (semis)
 - AVAV -0.78 (defense)
 - RGTI -0.78 (quantum)
 - QBTS -0.77 (quantum)
