@@ -7,19 +7,15 @@ Net direction per theme = each outlet's call (up/down × strength) weighted by h
 
 | Theme | Net tilt | Applied (×0.30) |
 |-------|---------:|----------------:|
-| ai | -0.34 | -0.103 |
-| semis | -0.34 | -0.103 |
-| financials | +0.06 | +0.018 |
-| energy | +0.00 | +0.000 |
-| materials | +0.00 | +0.000 |
+| crypto | -0.06 | -0.018 |
+| semis | +0.00 | +0.000 |
+| ai | +0.00 | +0.000 |
 
 **Headlines (outlet → calls):**
-- Nvidia shares fall sharply (reports range ~4-8%) and drag Broadcom, Oracle, AMD after a WSJ report that OpenAI's annualized revenue stalled near $50B, nearly 20% below internal targets, reviving AI-capex return worries — _ai down/strong, semis down/strong_ (finance.yahoo.com)
-- Nasdaq futures fall as Nvidia is pressured again on Dec 6, with Tesla also weak after its SpaceX merger talks were called off; AI-bubble jitters persist into the week of Jensen Huang's classified House Intelligence hearing — _ai down/moderate, semis down/moderate_ (cnbc.com)
-- Nvidia CEO Jensen Huang testifies to the Senate Banking Committee that AI chips reached China via a 'complicated supply chain,' intensifying Congressional push (AI Overwatch Act, Chip Security Act) for tighter export controls on NVDA/semis — _ai down/moderate, semis down/moderate_ (cnbc.com)
-- OPEC+ pauses planned output hikes beyond December amid supply-glut fears, with Brent/WTI sliding toward multi-month lows and the UAE's OPEC/OPEC+ exit adding to uncertainty — _energy down/moderate_ (khaleejtimes.com)
-- US reportedly moves to allow some Chinese-origin critical minerals despite the Pentagon's Jan 2027 ban deadline, easing the scarcity premium domestic rare-earth producers (e.g., MP Materials) had been pricing in — _materials down/mild_ (mining.com)
-- Markets brace for a widely-expected 25bp Fed rate hike at the Dec 8-9 FOMC meeting (CME FedWatch ~95%), lifting the target range toward 4.00-4.25% and supporting bank net-interest-margin outlook even as a weak Nov jobs report complicates the path beyond December — _financials up/mild_ (finance.yahoo.com)
+- US Commerce Dept confirms approval for Nvidia to export H200 AI chips (~18-month-old generation) to China; Nasdaq chipmakers rebound in Dec 8 premarket after Monday's tech-led selloff — _semis up/moderate, ai up/mild_ (techcrunch.com)
+- Senators Ricketts and Coons introduce bipartisan bill to block Nvidia H200 exports to China for over two years, adding to Nvidia's own Dec 1 export-control compliance overhaul (new Fleet Intelligence verification for non-US neoclouds) — _semis down/mild, ai down/mild_ (w.media)
+- Dow, S&P 500, Nasdaq slide and Bitcoin plummets (from ~$60,000 toward the low-$40,000s) in a rocky start to December, with crypto outlets tying the crash to AI/quantum-computing-driven encryption fears; crypto-linked equities (COIN, MSTR, MARA, RIOT) under pressure — _crypto down/strong_ (finance.yahoo.com)
+- Fed's two-day FOMC meeting began Dec 8; preview coverage is split on whether a hike or a cut is more likely (decision due Dec 9-10), and US stocks fell Monday (Nasdaq -1.5%, S&P -1%) partly on rate-outlook jitters and the collapsed Tesla-SpaceX merger talks. No directional call taken — conflicting previews, outcome not yet known. — __ (stl.news)
 
 **Outlet reliability (learned, per theme):**
 - ajc.com (overall 0.31): financials 0.20
@@ -65,19 +61,19 @@ Net direction per theme = each outlet's call (up/down × strength) weighted by h
 | 10 | **PSX** | +0.58 | +0.58 | +0.00 | energy |
 | 11 | **VLO** | +0.58 | +0.58 | +0.00 | energy |
 | 12 | **MRNA** | +0.57 | +0.57 | +0.00 | healthcare |
-| 13 | **QLYS** | +0.56 | +0.56 | +0.00 | cyber |
-| 14 | **FTNT** | +0.56 | +0.56 | +0.00 | cyber |
-| 15 | **QMCO** | +0.54 | +0.54 | +0.00 | quantum |
+| 13 | **AMD** | +0.56 | +0.56 | +0.00 | ai,semis |
+| 14 | **DELL** | +0.56 | +0.56 | +0.00 | ai |
+| 15 | **QLYS** | +0.56 | +0.56 | +0.00 | cyber |
 
 ## Bottom 8 — likely DOWN
-- SOUN -0.90 (ai)
-- BBAI -0.90 (ai)
-- INDI -0.87 (semis)
+- SOUN -0.80 (ai)
 - JOBY -0.80 (space)
+- BBAI -0.80 (ai)
 - LAES -0.80 (quantum)
 - AVAV -0.78 (defense)
 - RGTI -0.78 (quantum)
 - QBTS -0.77 (quantum)
+- INDI -0.77 (semis)
 
 ## Dip-in-uptrend (strong long-term, pulling back now)
 - **GTLB** — 20d -22.2%, -22.2% off recent high

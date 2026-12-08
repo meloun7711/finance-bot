@@ -1,67 +1,41 @@
 {
+  "as_of": "2026-12-08",
   "themes": {
-    "ai": -0.5,
-    "semis": -0.45,
-    "energy": -0.3,
-    "materials": -0.15,
-    "financials": 0.15
+    "semis": 0.3,
+    "crypto": -0.6
   },
   "events": [
     {
-      "headline": "Nvidia shares fall sharply (reports range ~4-8%) and drag Broadcom, Oracle, AMD after a WSJ report that OpenAI's annualized revenue stalled near $50B, nearly 20% below internal targets, reviving AI-capex return worries",
+      "headline": "US Commerce Dept confirms approval for Nvidia to export H200 AI chips (~18-month-old generation) to China; Nasdaq chipmakers rebound in Dec 8 premarket after Monday's tech-led selloff",
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/?p=3073906",
+      "calls": [
+        {"theme": "semis", "dir": "up", "strength": "moderate"},
+        {"theme": "ai", "dir": "up", "strength": "mild"}
+      ]
+    },
+    {
+      "headline": "Senators Ricketts and Coons introduce bipartisan bill to block Nvidia H200 exports to China for over two years, adding to Nvidia's own Dec 1 export-control compliance overhaul (new Fleet Intelligence verification for non-US neoclouds)",
+      "source": "w.media",
+      "url": "https://w.media/nvidia-strengthens-export-control-and-national-security-compliance-measures/",
+      "calls": [
+        {"theme": "semis", "dir": "down", "strength": "mild"},
+        {"theme": "ai", "dir": "down", "strength": "mild"}
+      ]
+    },
+    {
+      "headline": "Dow, S&P 500, Nasdaq slide and Bitcoin plummets (from ~$60,000 toward the low-$40,000s) in a rocky start to December, with crypto outlets tying the crash to AI/quantum-computing-driven encryption fears; crypto-linked equities (COIN, MSTR, MARA, RIOT) under pressure",
       "source": "finance.yahoo.com",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/why-nvidia-stock-down-today-105300115.html",
+      "url": "https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-slide-bitcoin-plummets-in-rocky-start-to-december-193246071.html",
       "calls": [
-        {"theme": "ai", "dir": "down", "strength": "strong"},
-        {"theme": "semis", "dir": "down", "strength": "strong"}
+        {"theme": "crypto", "dir": "down", "strength": "strong"}
       ]
     },
     {
-      "headline": "Nasdaq futures fall as Nvidia is pressured again on Dec 6, with Tesla also weak after its SpaceX merger talks were called off; AI-bubble jitters persist into the week of Jensen Huang's classified House Intelligence hearing",
-      "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
-      "calls": [
-        {"theme": "ai", "dir": "down", "strength": "moderate"},
-        {"theme": "semis", "dir": "down", "strength": "moderate"}
-      ]
-    },
-    {
-      "headline": "Nvidia CEO Jensen Huang testifies to the Senate Banking Committee that AI chips reached China via a 'complicated supply chain,' intensifying Congressional push (AI Overwatch Act, Chip Security Act) for tighter export controls on NVDA/semis",
-      "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
-      "calls": [
-        {"theme": "ai", "dir": "down", "strength": "moderate"},
-        {"theme": "semis", "dir": "down", "strength": "moderate"}
-      ]
-    },
-    {
-      "headline": "OPEC+ pauses planned output hikes beyond December amid supply-glut fears, with Brent/WTI sliding toward multi-month lows and the UAE's OPEC/OPEC+ exit adding to uncertainty",
-      "source": "khaleejtimes.com",
-      "url": "https://www.khaleejtimes.com/business/energy/opec-pauses-oil-output-hikes-beyond-december-amid-glut-fears",
-      "calls": [
-        {"theme": "energy", "dir": "down", "strength": "moderate"}
-      ]
-    },
-    {
-      "headline": "US reportedly moves to allow some Chinese-origin critical minerals despite the Pentagon's Jan 2027 ban deadline, easing the scarcity premium domestic rare-earth producers (e.g., MP Materials) had been pricing in",
-      "source": "mining.com",
-      "url": "https://www.mining.com/web/us-to-allow-chinese-critical-minerals-despite-trump-ban/",
-      "calls": [
-        {"theme": "materials", "dir": "down", "strength": "mild"}
-      ]
-    },
-    {
-      "headline": "Markets brace for a widely-expected 25bp Fed rate hike at the Dec 8-9 FOMC meeting (CME FedWatch ~95%), lifting the target range toward 4.00-4.25% and supporting bank net-interest-margin outlook even as a weak Nov jobs report complicates the path beyond December",
-      "source": "finance.yahoo.com",
-      "url": "https://finance.yahoo.com/economy/policy/articles/markets-bracing-another-fed-rate-015247271.html",
-      "calls": [
-        {"theme": "financials", "dir": "up", "strength": "mild"}
-      ]
+      "headline": "Fed's two-day FOMC meeting began Dec 8; preview coverage is split on whether a hike or a cut is more likely (decision due Dec 9-10), and US stocks fell Monday (Nasdaq -1.5%, S&P -1%) partly on rate-outlook jitters and the collapsed Tesla-SpaceX merger talks. No directional call taken — conflicting previews, outcome not yet known.",
+      "source": "stl.news",
+      "url": "https://www.stl.news/stock-market-today-update-december-8-2026-1230-am-et/",
+      "calls": []
     }
-  ],
-  "discarded_as_unverified": [
-    "Iranian IRGC claims of tanker/mine activity near the Strait of Hormuz remain disputed/unconfirmed by Western wire services; excluded from defense/energy tilt as single-source/rumor.",
-    "An older, apparently stale report claiming >90% odds of a December 2026 rate CUT is contradicted by newer (Dec 4-6) CME FedWatch/Kalshi data showing a hike is priced in; the cut claim was discarded in favor of the hike consensus.",
-    "No credible, dated (within the last few days) defense/geopolitics event met the bar for a tilt; defense left at neutral (0) this run."
   ]
 }
