@@ -1,41 +1,46 @@
 {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "themes": {
     "semis": 0.3,
-    "crypto": -0.6
+    "ai": 0.2,
+    "energy": -0.3
   },
   "events": [
     {
-      "headline": "US Commerce Dept confirms approval for Nvidia to export H200 AI chips (~18-month-old generation) to China; Nasdaq chipmakers rebound in Dec 8 premarket after Monday's tech-led selloff",
-      "source": "techcrunch.com",
-      "url": "https://techcrunch.com/?p=3073906",
-      "calls": [
-        {"theme": "semis", "dir": "up", "strength": "moderate"},
-        {"theme": "ai", "dir": "up", "strength": "mild"}
-      ]
+      "headline": "AI-linked memory/storage stocks (Micron, SanDisk, SK Hynix) extend a December rally on strong data-center demand; Micron inks supply deals running past 2031, SanDisk data-center revenue +61% sequentially, analysts flag AI could consume ~70% of high-end memory output in 2026",
+      "themes": ["semis", "ai"],
+      "source": "reuters.com (via stocktwits.com/webull.com aggregation)",
+      "url": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-skhy-micron-deals-2031-minimum-prices-beat-margin-highs/cN5TPWKR9Yh"
     },
     {
-      "headline": "Senators Ricketts and Coons introduce bipartisan bill to block Nvidia H200 exports to China for over two years, adding to Nvidia's own Dec 1 export-control compliance overhaul (new Fleet Intelligence verification for non-US neoclouds)",
-      "source": "w.media",
-      "url": "https://w.media/nvidia-strengthens-export-control-and-national-security-compliance-measures/",
-      "calls": [
-        {"theme": "semis", "dir": "down", "strength": "mild"},
-        {"theme": "ai", "dir": "down", "strength": "mild"}
-      ]
+      "headline": "Nvidia halted shipments of licensed Hopper-generation chips (incl. H200) to China in mid-November; ~600,000 H200 units reportedly stuck in Hong Kong awaiting Beijing import approval, partially offsetting the US's own H200 export approval",
+      "themes": ["semis", "ai"],
+      "source": "reuters.com (via thenextweb.com/techrepublic.com)",
+      "url": "https://thenextweb.com/news/nvidia-h200-chips-hong-kong-china-import-approval"
     },
     {
-      "headline": "Dow, S&P 500, Nasdaq slide and Bitcoin plummets (from ~$60,000 toward the low-$40,000s) in a rocky start to December, with crypto outlets tying the crash to AI/quantum-computing-driven encryption fears; crypto-linked equities (COIN, MSTR, MARA, RIOT) under pressure",
-      "source": "finance.yahoo.com",
-      "url": "https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-slide-bitcoin-plummets-in-rocky-start-to-december-193246071.html",
-      "calls": [
-        {"theme": "crypto", "dir": "down", "strength": "strong"}
-      ]
+      "headline": "OPEC+ holds oil output quotas unchanged into December amid demand/glut concerns; physical crude markets weakening as Strait of Hormuz shipments recover toward pre-war levels",
+      "themes": ["energy"],
+      "source": "worldoil.com",
+      "url": "https://worldoil.com/news/2026/11/1/opec-subgroup-keeps-oil-production-quotas-unchanged-for-december/"
     },
     {
-      "headline": "Fed's two-day FOMC meeting began Dec 8; preview coverage is split on whether a hike or a cut is more likely (decision due Dec 9-10), and US stocks fell Monday (Nasdaq -1.5%, S&P -1%) partly on rate-outlook jitters and the collapsed Tesla-SpaceX merger talks. No directional call taken — conflicting previews, outcome not yet known.",
-      "source": "stl.news",
-      "url": "https://www.stl.news/stock-market-today-update-december-8-2026-1230-am-et/",
-      "calls": []
+      "headline": "Tesla and SpaceX called off their ~$3.3-3.5T merger talks on Dec 7 after special committees failed to agree on valuation; Tesla shares fell sharply, Musk was recused from negotiations due to conflict of interest",
+      "themes": [],
+      "source": "scmp.com",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3377187/tesla-spacex-end-mega-merger-talks-over-valuation-deadlock"
+    },
+    {
+      "headline": "FOMC's two-day December meeting (Dec 9-10) is underway; pre-meeting coverage is split between a cut and a hold/hike, with no confirmed outcome yet as of today -- no directional call taken pending the decision",
+      "themes": [],
+      "source": "ey.com",
+      "url": "https://ey.com/en_us/insights/strategy/macroeconomics/fomc-meeting"
+    },
+    {
+      "headline": "Ukraine's army chief says the front line has stabilised after a Dec 6 Russian strike on Zaporizhzhia; EU leaders failed to agree on the remaining EUR45bn of a EUR90bn 2027 Ukraine support loan at a Dec 3 summit -- mixed, no clear escalation signal, no tilt taken",
+      "themes": [],
+      "source": "letemps.ch",
+      "url": "https://www.letemps.ch/en/world/live-war-against-ukraine-the-front-line-has-stabilised-says-ukraine-s-army-chief"
     }
   ]
 }

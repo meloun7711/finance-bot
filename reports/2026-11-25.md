@@ -7,15 +7,17 @@ Net direction per theme = each outlet's call (up/down × strength) weighted by h
 
 | Theme | Net tilt | Applied (×0.30) |
 |-------|---------:|----------------:|
-| crypto | -0.06 | -0.018 |
 | semis | +0.00 | +0.000 |
 | ai | +0.00 | +0.000 |
+| energy | +0.00 | +0.000 |
 
 **Headlines (outlet → calls):**
-- US Commerce Dept confirms approval for Nvidia to export H200 AI chips (~18-month-old generation) to China; Nasdaq chipmakers rebound in Dec 8 premarket after Monday's tech-led selloff — _semis up/moderate, ai up/mild_ (techcrunch.com)
-- Senators Ricketts and Coons introduce bipartisan bill to block Nvidia H200 exports to China for over two years, adding to Nvidia's own Dec 1 export-control compliance overhaul (new Fleet Intelligence verification for non-US neoclouds) — _semis down/mild, ai down/mild_ (w.media)
-- Dow, S&P 500, Nasdaq slide and Bitcoin plummets (from ~$60,000 toward the low-$40,000s) in a rocky start to December, with crypto outlets tying the crash to AI/quantum-computing-driven encryption fears; crypto-linked equities (COIN, MSTR, MARA, RIOT) under pressure — _crypto down/strong_ (finance.yahoo.com)
-- Fed's two-day FOMC meeting began Dec 8; preview coverage is split on whether a hike or a cut is more likely (decision due Dec 9-10), and US stocks fell Monday (Nasdaq -1.5%, S&P -1%) partly on rate-outlook jitters and the collapsed Tesla-SpaceX merger talks. No directional call taken — conflicting previews, outcome not yet known. — __ (stl.news)
+- AI-linked memory/storage stocks (Micron, SanDisk, SK Hynix) extend a December rally on strong data-center demand; Micron inks supply deals running past 2031, SanDisk data-center revenue +61% sequentially, analysts flag AI could consume ~70% of high-end memory output in 2026 — _semis, ai_ (reuters.com (via stocktwits.com/webull.com aggregation))
+- Nvidia halted shipments of licensed Hopper-generation chips (incl. H200) to China in mid-November; ~600,000 H200 units reportedly stuck in Hong Kong awaiting Beijing import approval, partially offsetting the US's own H200 export approval — _semis, ai_ (reuters.com (via thenextweb.com/techrepublic.com))
+- OPEC+ holds oil output quotas unchanged into December amid demand/glut concerns; physical crude markets weakening as Strait of Hormuz shipments recover toward pre-war levels — _energy_ (worldoil.com)
+- Tesla and SpaceX called off their ~$3.3-3.5T merger talks on Dec 7 after special committees failed to agree on valuation; Tesla shares fell sharply, Musk was recused from negotiations due to conflict of interest — __ (scmp.com)
+- FOMC's two-day December meeting (Dec 9-10) is underway; pre-meeting coverage is split between a cut and a hold/hike, with no confirmed outcome yet as of today -- no directional call taken pending the decision — __ (ey.com)
+- Ukraine's army chief says the front line has stabilised after a Dec 6 Russian strike on Zaporizhzhia; EU leaders failed to agree on the remaining EUR45bn of a EUR90bn 2027 Ukraine support loan at a Dec 3 summit -- mixed, no clear escalation signal, no tilt taken — __ (letemps.ch)
 
 **Outlet reliability (learned, per theme):**
 - ajc.com (overall 0.31): financials 0.20
