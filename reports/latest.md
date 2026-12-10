@@ -7,17 +7,14 @@ Net direction per theme = each outlet's call (up/down × strength) weighted by h
 
 | Theme | Net tilt | Applied (×0.30) |
 |-------|---------:|----------------:|
-| semis | +0.00 | +0.000 |
-| ai | +0.00 | +0.000 |
 | energy | +0.00 | +0.000 |
+| defense | +0.00 | +0.000 |
+| financials | +0.00 | +0.000 |
 
 **Headlines (outlet → calls):**
-- AI-linked memory/storage stocks (Micron, SanDisk, SK Hynix) extend a December rally on strong data-center demand; Micron inks supply deals running past 2031, SanDisk data-center revenue +61% sequentially, analysts flag AI could consume ~70% of high-end memory output in 2026 — _semis, ai_ (reuters.com (via stocktwits.com/webull.com aggregation))
-- Nvidia halted shipments of licensed Hopper-generation chips (incl. H200) to China in mid-November; ~600,000 H200 units reportedly stuck in Hong Kong awaiting Beijing import approval, partially offsetting the US's own H200 export approval — _semis, ai_ (reuters.com (via thenextweb.com/techrepublic.com))
-- OPEC+ holds oil output quotas unchanged into December amid demand/glut concerns; physical crude markets weakening as Strait of Hormuz shipments recover toward pre-war levels — _energy_ (worldoil.com)
-- Tesla and SpaceX called off their ~$3.3-3.5T merger talks on Dec 7 after special committees failed to agree on valuation; Tesla shares fell sharply, Musk was recused from negotiations due to conflict of interest — __ (scmp.com)
-- FOMC's two-day December meeting (Dec 9-10) is underway; pre-meeting coverage is split between a cut and a hold/hike, with no confirmed outcome yet as of today -- no directional call taken pending the decision — __ (ey.com)
-- Ukraine's army chief says the front line has stabilised after a Dec 6 Russian strike on Zaporizhzhia; EU leaders failed to agree on the remaining EUR45bn of a EUR90bn 2027 Ukraine support loan at a Dec 3 summit -- mixed, no clear escalation signal, no tilt taken — __ (letemps.ch)
+- Iran's Revolutionary Guard navy reports multiple tanker fires and mine strikes in the Strait of Hormuz, escalating disruption to oil shipping — _energy, defense_ (aljazeera.com)
+- Fed raises interest rates by a quarter point to 4%-4.25%, signals further hikes as inflation stays elevated — _financials_ (washingtonpost.com)
+- OPEC+ pauses output hikes beyond December amid supply-glut fears, keeping a tightened cut layer in place through year-end — _energy_ (bnnbloomberg.ca)
 
 **Outlet reliability (learned, per theme):**
 - ajc.com (overall 0.31): financials 0.20
