@@ -7,14 +7,19 @@ Net direction per theme = each outlet's call (up/down × strength) weighted by h
 
 | Theme | Net tilt | Applied (×0.30) |
 |-------|---------:|----------------:|
+| financials | +0.00 | +0.000 |
+| ai | +0.00 | +0.000 |
+| semis | +0.00 | +0.000 |
 | energy | +0.00 | +0.000 |
 | defense | +0.00 | +0.000 |
-| financials | +0.00 | +0.000 |
+| crypto | +0.00 | +0.000 |
 
 **Headlines (outlet → calls):**
-- Iran's Revolutionary Guard navy reports multiple tanker fires and mine strikes in the Strait of Hormuz, escalating disruption to oil shipping — _energy, defense_ (aljazeera.com)
-- Fed raises interest rates by a quarter point to 4%-4.25%, signals further hikes as inflation stays elevated — _financials_ (washingtonpost.com)
-- OPEC+ pauses output hikes beyond December amid supply-glut fears, keeping a tightened cut layer in place through year-end — _energy_ (bnnbloomberg.ca)
+- Fed raises rates a quarter point to 4%-4.25% despite Trump pressure, signals further hikes in 2027 as inflation stays elevated — _financials_ (federalreserve.gov)
+- S&P 500 tumbles ~3% on Dec 10 and Nasdaq futures extend losses into Dec 11 as softer CPI fails to ease Fed hawkishness and AI-buildout financing worries resurface — _ai, semis, financials_ (bloomberg.com)
+- Attacks on oil tankers in the Strait of Hormuz continue (mine strikes, drone/projectile hits); US CENTCOM struck a tanker for violating the naval blockade on Iran — _energy, defense_ (gcaptain.com)
+- US Oil Fund (USO) fell nearly 5% premarket Dec 11 as broad risk-off and demand-growth fears outweigh ongoing Gulf shipping disruptions — _energy_ (stocktitan.net)
+- Bitcoin slides ~6% to around $47,000 as risk assets sell off following the Fed's hawkish hike — _crypto_ (babypips.com)
 
 **Outlet reliability (learned, per theme):**
 - ajc.com (overall 0.31): financials 0.20

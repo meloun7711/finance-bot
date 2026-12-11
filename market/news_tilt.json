@@ -1,27 +1,42 @@
 {
   "themes": {
-    "energy": 0.5,
+    "ai": -0.4,
+    "semis": -0.3,
+    "financials": -0.3,
     "defense": 0.4,
-    "financials": -0.2
+    "energy": 0.25,
+    "crypto": -0.3
   },
   "events": [
     {
-      "headline": "Iran's Revolutionary Guard navy reports multiple tanker fires and mine strikes in the Strait of Hormuz, escalating disruption to oil shipping",
-      "themes": ["energy", "defense"],
-      "source": "aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
-    },
-    {
-      "headline": "Fed raises interest rates by a quarter point to 4%-4.25%, signals further hikes as inflation stays elevated",
+      "headline": "Fed raises rates a quarter point to 4%-4.25% despite Trump pressure, signals further hikes in 2027 as inflation stays elevated",
       "themes": ["financials"],
-      "source": "washingtonpost.com",
-      "url": "https://washingtonpost.com/business/2026/12/09/fed-raises-interest-rates-again-trump-demands-cuts"
+      "source": "federalreserve.gov",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
     },
     {
-      "headline": "OPEC+ pauses output hikes beyond December amid supply-glut fears, keeping a tightened cut layer in place through year-end",
+      "headline": "S&P 500 tumbles ~3% on Dec 10 and Nasdaq futures extend losses into Dec 11 as softer CPI fails to ease Fed hawkishness and AI-buildout financing worries resurface",
+      "themes": ["ai", "semis", "financials"],
+      "source": "bloomberg.com",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates"
+    },
+    {
+      "headline": "Attacks on oil tankers in the Strait of Hormuz continue (mine strikes, drone/projectile hits); US CENTCOM struck a tanker for violating the naval blockade on Iran",
+      "themes": ["energy", "defense"],
+      "source": "gcaptain.com",
+      "url": "https://gcaptain.com/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/"
+    },
+    {
+      "headline": "US Oil Fund (USO) fell nearly 5% premarket Dec 11 as broad risk-off and demand-growth fears outweigh ongoing Gulf shipping disruptions",
       "themes": ["energy"],
-      "source": "bnnbloomberg.ca",
-      "url": "https://www.bnnbloomberg.ca/business/international/2026/11/29/major-opec-members-end-meeting-without-disclosing-2027-production-targets/"
+      "source": "stocktitan.net",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-11-2026"
+    },
+    {
+      "headline": "Bitcoin slides ~6% to around $47,000 as risk assets sell off following the Fed's hawkish hike",
+      "themes": ["crypto"],
+      "source": "babypips.com",
+      "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-10"
     }
   ]
 }
