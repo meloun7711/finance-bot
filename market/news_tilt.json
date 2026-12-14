@@ -2,10 +2,12 @@
   "themes": {
     "ai": -0.4,
     "semis": -0.3,
-    "financials": -0.3,
+    "financials": -0.2,
     "defense": 0.4,
     "energy": 0.25,
-    "crypto": -0.3
+    "crypto": -0.3,
+    "materials": -0.15,
+    "healthcare": 0.3
   },
   "events": [
     {
@@ -37,6 +39,24 @@
       "themes": ["crypto"],
       "source": "babypips.com",
       "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-10"
+    },
+    {
+      "headline": "US bank regulators finalize revised Basel III capital rules on Dec 10 in a split vote, easing capital requirements in a win for large Wall Street banks",
+      "themes": ["financials"],
+      "source": "news.bgov.com",
+      "url": "https://news.bgov.com/banking-law/fed-to-finalize-big-bank-capital-changes-in-win-for-wall-street"
+    },
+    {
+      "headline": "China's Ministry of Commerce extends suspension of expanded rare-earth and battery-material export controls to January 10, 2027, continuing the US-China trade truce",
+      "themes": ["materials"],
+      "source": "spglobal.com",
+      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027"
+    },
+    {
+      "headline": "Eli Lilly's oral GLP-1 treatment wins FDA approval for Type 2 diabetes, lifting the stock amid Dec 11 market rebound led by Oracle and Nvidia",
+      "themes": ["healthcare"],
+      "source": "finance.yahoo.com",
+      "url": "https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-rise-as-oracle-nvidia-lead-ai-trade-resurgence-210423219.html"
     }
   ]
 }

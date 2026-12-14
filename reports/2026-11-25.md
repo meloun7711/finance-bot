@@ -7,12 +7,14 @@ Net direction per theme = each outlet's call (up/down × strength) weighted by h
 
 | Theme | Net tilt | Applied (×0.30) |
 |-------|---------:|----------------:|
+| healthcare | +0.06 | +0.018 |
 | financials | +0.00 | +0.000 |
 | ai | +0.00 | +0.000 |
 | semis | +0.00 | +0.000 |
 | energy | +0.00 | +0.000 |
 | defense | +0.00 | +0.000 |
 | crypto | +0.00 | +0.000 |
+| materials | +0.00 | +0.000 |
 
 **Headlines (outlet → calls):**
 - Fed raises rates a quarter point to 4%-4.25% despite Trump pressure, signals further hikes in 2027 as inflation stays elevated — _financials_ (federalreserve.gov)
@@ -20,6 +22,9 @@ Net direction per theme = each outlet's call (up/down × strength) weighted by h
 - Attacks on oil tankers in the Strait of Hormuz continue (mine strikes, drone/projectile hits); US CENTCOM struck a tanker for violating the naval blockade on Iran — _energy, defense_ (gcaptain.com)
 - US Oil Fund (USO) fell nearly 5% premarket Dec 11 as broad risk-off and demand-growth fears outweigh ongoing Gulf shipping disruptions — _energy_ (stocktitan.net)
 - Bitcoin slides ~6% to around $47,000 as risk assets sell off following the Fed's hawkish hike — _crypto_ (babypips.com)
+- US bank regulators finalize revised Basel III capital rules on Dec 10 in a split vote, easing capital requirements in a win for large Wall Street banks — _financials_ (news.bgov.com)
+- China's Ministry of Commerce extends suspension of expanded rare-earth and battery-material export controls to January 10, 2027, continuing the US-China trade truce — _materials_ (spglobal.com)
+- Eli Lilly's oral GLP-1 treatment wins FDA approval for Type 2 diabetes, lifting the stock amid Dec 11 market rebound led by Oracle and Nvidia — _healthcare_ (finance.yahoo.com)
 
 **Outlet reliability (learned, per theme):**
 - ajc.com (overall 0.31): financials 0.20
@@ -61,10 +66,10 @@ Net direction per theme = each outlet's call (up/down × strength) weighted by h
 | 6 | **VRNS** | +0.61 | +0.61 | +0.00 | cyber |
 | 7 | **CRWD** | +0.60 | +0.60 | +0.00 | cyber |
 | 8 | **MPC** | +0.59 | +0.59 | +0.00 | energy |
-| 9 | **S** | +0.58 | +0.58 | +0.00 | cyber |
-| 10 | **PSX** | +0.58 | +0.58 | +0.00 | energy |
-| 11 | **VLO** | +0.58 | +0.58 | +0.00 | energy |
-| 12 | **MRNA** | +0.57 | +0.57 | +0.00 | healthcare |
+| 9 | **MRNA** | +0.59 | +0.57 | +0.06 | healthcare |
+| 10 | **S** | +0.58 | +0.58 | +0.00 | cyber |
+| 11 | **PSX** | +0.58 | +0.58 | +0.00 | energy |
+| 12 | **VLO** | +0.58 | +0.58 | +0.00 | energy |
 | 13 | **AMD** | +0.56 | +0.56 | +0.00 | ai,semis |
 | 14 | **DELL** | +0.56 | +0.56 | +0.00 | ai |
 | 15 | **QLYS** | +0.56 | +0.56 | +0.00 | cyber |
