@@ -1,62 +1,48 @@
 {
-  "themes": {
-    "ai": -0.4,
-    "semis": -0.3,
-    "financials": -0.2,
-    "defense": 0.4,
-    "energy": 0.25,
-    "crypto": -0.3,
-    "materials": -0.15,
-    "healthcare": 0.3
-  },
+  "as_of": "2026-12-15",
   "events": [
     {
-      "headline": "Fed raises rates a quarter point to 4%-4.25% despite Trump pressure, signals further hikes in 2027 as inflation stays elevated",
-      "themes": ["financials"],
-      "source": "federalreserve.gov",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+      "headline": "Fed raises rates a quarter point to 4%-4.25% on Dec 9 (unanimous FOMC vote), signals at least two more hikes in 2027, defying Trump pressure to cut",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+      "calls": [
+        {"theme": "financials", "dir": "down", "strength": "moderate"}
+      ]
     },
     {
-      "headline": "S&P 500 tumbles ~3% on Dec 10 and Nasdaq futures extend losses into Dec 11 as softer CPI fails to ease Fed hawkishness and AI-buildout financing worries resurface",
-      "themes": ["ai", "semis", "financials"],
-      "source": "bloomberg.com",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates"
-    },
-    {
-      "headline": "Attacks on oil tankers in the Strait of Hormuz continue (mine strikes, drone/projectile hits); US CENTCOM struck a tanker for violating the naval blockade on Iran",
-      "themes": ["energy", "defense"],
+      "headline": "Iran's Revolutionary Guards say five tankers hit naval mines in the Strait of Hormuz on Dec 13; Bloomberg reports almost-daily missile/drone attacks on Gulf shipping, with IMO logging 151 vessel incidents over two months, though regional energy flows have not been materially disrupted yet",
       "source": "gcaptain.com",
-      "url": "https://gcaptain.com/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/"
+      "url": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/",
+      "calls": [
+        {"theme": "defense", "dir": "up", "strength": "strong"},
+        {"theme": "energy", "dir": "up", "strength": "moderate"}
+      ]
     },
     {
-      "headline": "US Oil Fund (USO) fell nearly 5% premarket Dec 11 as broad risk-off and demand-growth fears outweigh ongoing Gulf shipping disruptions",
-      "themes": ["energy"],
-      "source": "stocktitan.net",
-      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-11-2026"
+      "headline": "DOJ unseals a Dec 8 superseding indictment in Manhattan charging a Chinese executive (and Megaspeed-linked associates) over a $2.5B scheme diverting Nvidia-equipped servers to China; Congress moves toward stricter chip export controls and Nvidia shares have erased gains since Huang's return as CEO",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+      "calls": [
+        {"theme": "semis", "dir": "down", "strength": "moderate"},
+        {"theme": "ai", "dir": "down", "strength": "mild"}
+      ]
     },
     {
-      "headline": "Bitcoin slides ~6% to around $47,000 as risk assets sell off following the Fed's hawkish hike",
-      "themes": ["crypto"],
-      "source": "babypips.com",
-      "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-10"
-    },
-    {
-      "headline": "US bank regulators finalize revised Basel III capital rules on Dec 10 in a split vote, easing capital requirements in a win for large Wall Street banks",
-      "themes": ["financials"],
-      "source": "news.bgov.com",
-      "url": "https://news.bgov.com/banking-law/fed-to-finalize-big-bank-capital-changes-in-win-for-wall-street"
-    },
-    {
-      "headline": "China's Ministry of Commerce extends suspension of expanded rare-earth and battery-material export controls to January 10, 2027, continuing the US-China trade truce",
-      "themes": ["materials"],
-      "source": "spglobal.com",
-      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027"
-    },
-    {
-      "headline": "Eli Lilly's oral GLP-1 treatment wins FDA approval for Type 2 diabetes, lifting the stock amid Dec 11 market rebound led by Oracle and Nvidia",
-      "themes": ["healthcare"],
+      "headline": "TSMC reports record November revenue, up 63.5% y/y, with management saying AI chip demand remains 'far above' its capacity to supply",
       "source": "finance.yahoo.com",
-      "url": "https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-rise-as-oracle-nvidia-lead-ai-trade-resurgence-210423219.html"
+      "url": "https://finance.yahoo.com/technology/ai/articles/tsmc-reports-63-5-increase-105613465.html",
+      "calls": [
+        {"theme": "semis", "dir": "up", "strength": "strong"},
+        {"theme": "ai", "dir": "up", "strength": "strong"}
+      ]
+    },
+    {
+      "headline": "FDIC finalizes its GENIUS Act stablecoin rule for bank-affiliated issuers (Dec 11) and the OCC opens its stablecoin-issuer license/waiver window (Dec 14) ahead of the Jan 18, 2027 effective date; SEC also proposed (Dec 8) letting broker-dealers hold crypto alongside securities",
+      "source": "finance.yahoo.com",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/occ-opens-genius-act-license-104500436.html",
+      "calls": [
+        {"theme": "crypto", "dir": "up", "strength": "moderate"}
+      ]
     }
   ]
 }
