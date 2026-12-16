@@ -1,48 +1,34 @@
 {
-  "as_of": "2026-12-15",
+  "themes": {
+    "financials": 0.4,
+    "ai": 0.3,
+    "semis": 0.4,
+    "defense": -0.2
+  },
   "events": [
     {
-      "headline": "Fed raises rates a quarter point to 4%-4.25% on Dec 9 (unanimous FOMC vote), signals at least two more hikes in 2027, defying Trump pressure to cut",
-      "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
-      "calls": [
-        {"theme": "financials", "dir": "down", "strength": "moderate"}
-      ]
+      "headline": "Federal Reserve lifts key interest rate a quarter point to 4%-4.25%, signals more hikes to come despite Trump pressure to cut",
+      "themes": ["financials"],
+      "source": "ajc.com",
+      "url": "https://www.ajc.com/news/2026/12/federal-reserve-lifts-key-interest-rate-signals-more-hikes-to-come-despite-trumps-pressure/"
     },
     {
-      "headline": "Iran's Revolutionary Guards say five tankers hit naval mines in the Strait of Hormuz on Dec 13; Bloomberg reports almost-daily missile/drone attacks on Gulf shipping, with IMO logging 151 vessel incidents over two months, though regional energy flows have not been materially disrupted yet",
-      "source": "gcaptain.com",
-      "url": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/",
-      "calls": [
-        {"theme": "defense", "dir": "up", "strength": "strong"},
-        {"theme": "energy", "dir": "up", "strength": "moderate"}
-      ]
+      "headline": "Fed, OCC and FDIC finalize overhaul of big-bank capital requirements (effective Jan 2028), modestly easing capital requirements for large banks",
+      "themes": ["financials"],
+      "source": "federalreserve.gov",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
     },
     {
-      "headline": "DOJ unseals a Dec 8 superseding indictment in Manhattan charging a Chinese executive (and Megaspeed-linked associates) over a $2.5B scheme diverting Nvidia-equipped servers to China; Congress moves toward stricter chip export controls and Nvidia shares have erased gains since Huang's return as CEO",
-      "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-      "calls": [
-        {"theme": "semis", "dir": "down", "strength": "moderate"},
-        {"theme": "ai", "dir": "down", "strength": "mild"}
-      ]
-    },
-    {
-      "headline": "TSMC reports record November revenue, up 63.5% y/y, with management saying AI chip demand remains 'far above' its capacity to supply",
+      "headline": "Nvidia gets Beijing's and Washington's approval for H200 AI chip sales to China, clearing the way for shipments to resume under tight conditions",
+      "themes": ["ai", "semis"],
       "source": "finance.yahoo.com",
-      "url": "https://finance.yahoo.com/technology/ai/articles/tsmc-reports-63-5-increase-105613465.html",
-      "calls": [
-        {"theme": "semis", "dir": "up", "strength": "strong"},
-        {"theme": "ai", "dir": "up", "strength": "strong"}
-      ]
+      "url": "https://finance.yahoo.com/news/chinese-authorities-approve-nvidias-h200-013235310.html"
     },
     {
-      "headline": "FDIC finalizes its GENIUS Act stablecoin rule for bank-affiliated issuers (Dec 11) and the OCC opens its stablecoin-issuer license/waiver window (Dec 14) ahead of the Jan 18, 2027 effective date; SEC also proposed (Dec 8) letting broker-dealers hold crypto alongside securities",
-      "source": "finance.yahoo.com",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/occ-opens-genius-act-license-104500436.html",
-      "calls": [
-        {"theme": "crypto", "dir": "up", "strength": "moderate"}
-      ]
+      "headline": "Russia and Ukraine agree to Trump-mediated holiday ceasefires over New Year and Orthodox Christmas, though both sides remain skeptical it will hold",
+      "themes": ["defense"],
+      "source": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
     }
   ]
 }

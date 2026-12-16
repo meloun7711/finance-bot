@@ -7,19 +7,16 @@ Net direction per theme = each outlet's call (up/down × strength) weighted by h
 
 | Theme | Net tilt | Applied (×0.30) |
 |-------|---------:|----------------:|
-| financials | -0.48 | -0.144 |
-| semis | -0.16 | -0.049 |
-| ai | -0.07 | -0.021 |
-| crypto | +0.06 | +0.018 |
+| ai | +0.08 | +0.024 |
+| semis | +0.08 | +0.024 |
+| financials | +0.00 | +0.000 |
 | defense | +0.00 | +0.000 |
-| energy | +0.00 | +0.000 |
 
 **Headlines (outlet → calls):**
-- Fed raises rates a quarter point to 4%-4.25% on Dec 9 (unanimous FOMC vote), signals at least two more hikes in 2027, defying Trump pressure to cut — _financials down/moderate_ (cnbc.com)
-- Iran's Revolutionary Guards say five tankers hit naval mines in the Strait of Hormuz on Dec 13; Bloomberg reports almost-daily missile/drone attacks on Gulf shipping, with IMO logging 151 vessel incidents over two months, though regional energy flows have not been materially disrupted yet — _defense up/strong, energy up/moderate_ (gcaptain.com)
-- DOJ unseals a Dec 8 superseding indictment in Manhattan charging a Chinese executive (and Megaspeed-linked associates) over a $2.5B scheme diverting Nvidia-equipped servers to China; Congress moves toward stricter chip export controls and Nvidia shares have erased gains since Huang's return as CEO — _semis down/moderate, ai down/mild_ (cnbc.com)
-- TSMC reports record November revenue, up 63.5% y/y, with management saying AI chip demand remains 'far above' its capacity to supply — _semis up/strong, ai up/strong_ (finance.yahoo.com)
-- FDIC finalizes its GENIUS Act stablecoin rule for bank-affiliated issuers (Dec 11) and the OCC opens its stablecoin-issuer license/waiver window (Dec 14) ahead of the Jan 18, 2027 effective date; SEC also proposed (Dec 8) letting broker-dealers hold crypto alongside securities — _crypto up/moderate_ (finance.yahoo.com)
+- Federal Reserve lifts key interest rate a quarter point to 4%-4.25%, signals more hikes to come despite Trump pressure to cut — _financials_ (ajc.com)
+- Fed, OCC and FDIC finalize overhaul of big-bank capital requirements (effective Jan 2028), modestly easing capital requirements for large banks — _financials_ (federalreserve.gov)
+- Nvidia gets Beijing's and Washington's approval for H200 AI chip sales to China, clearing the way for shipments to resume under tight conditions — _ai, semis_ (finance.yahoo.com)
+- Russia and Ukraine agree to Trump-mediated holiday ceasefires over New Year and Orthodox Christmas, though both sides remain skeptical it will hold — _defense_ (aljazeera.com)
 
 **Outlet reliability (learned, per theme):**
 - ajc.com (overall 0.31): financials 0.20
@@ -61,23 +58,23 @@ Net direction per theme = each outlet's call (up/down × strength) weighted by h
 | 6 | **VRNS** | +0.61 | +0.61 | +0.00 | cyber |
 | 7 | **CRWD** | +0.60 | +0.60 | +0.00 | cyber |
 | 8 | **MPC** | +0.59 | +0.59 | +0.00 | energy |
-| 9 | **S** | +0.58 | +0.58 | +0.00 | cyber |
-| 10 | **PSX** | +0.58 | +0.58 | +0.00 | energy |
-| 11 | **VLO** | +0.58 | +0.58 | +0.00 | energy |
-| 12 | **MRNA** | +0.57 | +0.57 | +0.00 | healthcare |
-| 13 | **QLYS** | +0.56 | +0.56 | +0.00 | cyber |
-| 14 | **FTNT** | +0.56 | +0.56 | +0.00 | cyber |
-| 15 | **AMD** | +0.54 | +0.56 | -0.07 | ai,semis |
+| 9 | **AMD** | +0.59 | +0.56 | +0.08 | ai,semis |
+| 10 | **DELL** | +0.59 | +0.56 | +0.08 | ai |
+| 11 | **S** | +0.58 | +0.58 | +0.00 | cyber |
+| 12 | **PSX** | +0.58 | +0.58 | +0.00 | energy |
+| 13 | **VLO** | +0.58 | +0.58 | +0.00 | energy |
+| 14 | **MRNA** | +0.57 | +0.57 | +0.00 | healthcare |
+| 15 | **QLYS** | +0.56 | +0.56 | +0.00 | cyber |
 
 ## Bottom 8 — likely DOWN
-- SOUN -0.82 (ai)
-- BBAI -0.82 (ai)
-- INDI -0.82 (semis)
 - JOBY -0.80 (space)
 - LAES -0.80 (quantum)
 - AVAV -0.78 (defense)
 - RGTI -0.78 (quantum)
+- SOUN -0.78 (ai)
+- BBAI -0.77 (ai)
 - QBTS -0.77 (quantum)
+- KTOS -0.76 (defense)
 
 ## Dip-in-uptrend (strong long-term, pulling back now)
 - **GTLB** — 20d -22.2%, -22.2% off recent high
