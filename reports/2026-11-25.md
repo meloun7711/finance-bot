@@ -11,12 +11,17 @@ Net direction per theme = each outlet's call (up/down × strength) weighted by h
 | semis | +0.08 | +0.024 |
 | financials | +0.00 | +0.000 |
 | defense | +0.00 | +0.000 |
+| quantum | +0.00 | +0.000 |
+| cyber | +0.00 | +0.000 |
 
 **Headlines (outlet → calls):**
-- Federal Reserve lifts key interest rate a quarter point to 4%-4.25%, signals more hikes to come despite Trump pressure to cut — _financials_ (ajc.com)
-- Fed, OCC and FDIC finalize overhaul of big-bank capital requirements (effective Jan 2028), modestly easing capital requirements for large banks — _financials_ (federalreserve.gov)
-- Nvidia gets Beijing's and Washington's approval for H200 AI chip sales to China, clearing the way for shipments to resume under tight conditions — _ai, semis_ (finance.yahoo.com)
-- Russia and Ukraine agree to Trump-mediated holiday ceasefires over New Year and Orthodox Christmas, though both sides remain skeptical it will hold — _defense_ (aljazeera.com)
+- Fed raises benchmark rate a quarter point to 4.00%-4.25% in unanimous Dec 9 vote, signals two more hikes likely in 2027 despite Trump pressure to cut — _financials_ (federalreserve.gov)
+- Fed, OCC and FDIC finalize overhaul of big-bank capital requirements (effective Jan 2028), modestly easing capital rules for large banks — _financials_ (federalreserve.gov)
+- Trump keeps pushing a $1.5 trillion defense budget for 2027; NDAA and funding talks pending, defense contractors seen as direct beneficiaries — _defense_ (247wallst.com)
+- Russia agrees to expand holiday pause in Ukraine fighting to include a Christmas ceasefire window, though strikes continued around the announcement and prior truces were poorly observed — _defense_ (aljazeera.com)
+- NSA advisory urging faster shift to post-quantum cryptography, plus new fault-tolerant quantum computing research, sparks broad rally in quantum stocks (Quantinuum, IonQ, Rigetti, D-Wave) — _quantum_ (ibtimes.com.au)
+- Wave of major cyberattacks hits Japan Airlines (~92k records exposed), Singapore's Changi Airport booking systems, Czech Interior Ministry network, and Germany formally attributes several incidents to Russia-linked actors — _cyber_ (insurancejournal.com)
+- Nvidia's H200 AI chip sales to China get both Beijing's and Washington's approval under tight conditions, though actual shipments reportedly remain slow to materialize — _ai, semis_ (finance.yahoo.com)
 
 **Outlet reliability (learned, per theme):**
 - ajc.com (overall 0.31): financials 0.20

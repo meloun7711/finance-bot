@@ -1,34 +1,54 @@
 {
   "themes": {
-    "financials": 0.4,
-    "ai": 0.3,
-    "semis": 0.4,
-    "defense": -0.2
+    "financials": 0.2,
+    "defense": 0.2,
+    "quantum": 0.4,
+    "cyber": 0.3,
+    "ai": 0.2,
+    "semis": 0.2
   },
   "events": [
     {
-      "headline": "Federal Reserve lifts key interest rate a quarter point to 4%-4.25%, signals more hikes to come despite Trump pressure to cut",
+      "headline": "Fed raises benchmark rate a quarter point to 4.00%-4.25% in unanimous Dec 9 vote, signals two more hikes likely in 2027 despite Trump pressure to cut",
       "themes": ["financials"],
-      "source": "ajc.com",
-      "url": "https://www.ajc.com/news/2026/12/federal-reserve-lifts-key-interest-rate-signals-more-hikes-to-come-despite-trumps-pressure/"
+      "source": "federalreserve.gov",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
     },
     {
-      "headline": "Fed, OCC and FDIC finalize overhaul of big-bank capital requirements (effective Jan 2028), modestly easing capital requirements for large banks",
+      "headline": "Fed, OCC and FDIC finalize overhaul of big-bank capital requirements (effective Jan 2028), modestly easing capital rules for large banks",
       "themes": ["financials"],
       "source": "federalreserve.gov",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
     },
     {
-      "headline": "Nvidia gets Beijing's and Washington's approval for H200 AI chip sales to China, clearing the way for shipments to resume under tight conditions",
+      "headline": "Trump keeps pushing a $1.5 trillion defense budget for 2027; NDAA and funding talks pending, defense contractors seen as direct beneficiaries",
+      "themes": ["defense"],
+      "source": "247wallst.com",
+      "url": "https://247wallst.com/investing/2026/12/05/trump-keeps-pushing-a-1-5-trillion-defense-budget-here-are-the-defense-stocks-to-watch/"
+    },
+    {
+      "headline": "Russia agrees to expand holiday pause in Ukraine fighting to include a Christmas ceasefire window, though strikes continued around the announcement and prior truces were poorly observed",
+      "themes": ["defense"],
+      "source": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
+    },
+    {
+      "headline": "NSA advisory urging faster shift to post-quantum cryptography, plus new fault-tolerant quantum computing research, sparks broad rally in quantum stocks (Quantinuum, IonQ, Rigetti, D-Wave)",
+      "themes": ["quantum"],
+      "source": "ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/quantinuum-shares-surge-nsa-quantum-encryption-warning-1879757"
+    },
+    {
+      "headline": "Wave of major cyberattacks hits Japan Airlines (~92k records exposed), Singapore's Changi Airport booking systems, Czech Interior Ministry network, and Germany formally attributes several incidents to Russia-linked actors",
+      "themes": ["cyber"],
+      "source": "insurancejournal.com",
+      "url": "https://www.insurancejournal.com/news/national/2026/12/08/894921.htm"
+    },
+    {
+      "headline": "Nvidia's H200 AI chip sales to China get both Beijing's and Washington's approval under tight conditions, though actual shipments reportedly remain slow to materialize",
       "themes": ["ai", "semis"],
       "source": "finance.yahoo.com",
       "url": "https://finance.yahoo.com/news/chinese-authorities-approve-nvidias-h200-013235310.html"
-    },
-    {
-      "headline": "Russia and Ukraine agree to Trump-mediated holiday ceasefires over New Year and Orthodox Christmas, though both sides remain skeptical it will hold",
-      "themes": ["defense"],
-      "source": "aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
     }
   ]
 }
