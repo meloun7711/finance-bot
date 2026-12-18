@@ -1,54 +1,42 @@
 {
   "themes": {
+    "defense": 0.3,
+    "materials": 0.3,
     "financials": 0.2,
-    "defense": 0.2,
-    "quantum": 0.4,
-    "cyber": 0.3,
-    "ai": 0.2,
-    "semis": 0.2
+    "ai": -0.4,
+    "semis": -0.3,
+    "tech": -0.2
   },
   "events": [
     {
-      "headline": "Fed raises benchmark rate a quarter point to 4.00%-4.25% in unanimous Dec 9 vote, signals two more hikes likely in 2027 despite Trump pressure to cut",
+      "headline": "FOMC raises federal funds rate to 4%-4.25% in hawkish December decision",
       "themes": ["financials"],
       "source": "federalreserve.gov",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
     },
     {
-      "headline": "Fed, OCC and FDIC finalize overhaul of big-bank capital requirements (effective Jan 2028), modestly easing capital rules for large banks",
-      "themes": ["financials"],
-      "source": "federalreserve.gov",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
+      "headline": "Nvidia pauses shipments of several export-compliant AI chips to China",
+      "themes": ["ai", "semis"],
+      "source": "reuters.com (via stockanalysis.com)",
+      "url": "https://stockanalysis.com/news/nvidia-halts-china-shipments-export-compliant-chips/"
     },
     {
-      "headline": "Trump keeps pushing a $1.5 trillion defense budget for 2027; NDAA and funding talks pending, defense contractors seen as direct beneficiaries",
+      "headline": "AI concentration fears weigh on markets; Nasdaq ~16% below October peak",
+      "themes": ["ai", "tech"],
+      "source": "finance.yahoo.com",
+      "url": "https://finance.yahoo.com/news/stock-market-today-dec-17-223324724.html"
+    },
+    {
+      "headline": "Governments expand critical-minerals export controls; EU moves to restrict magnet-scrap exports",
+      "themes": ["materials"],
+      "source": "globaltradealert.org",
+      "url": "https://globaltradealert.org/blog/export-controls-on-critical-minerals-from-the-mine-to-foreign-factories"
+    },
+    {
+      "headline": "Trump presses for $1.5 trillion defense budget at Reagan National Defense Forum",
       "themes": ["defense"],
       "source": "247wallst.com",
       "url": "https://247wallst.com/investing/2026/12/05/trump-keeps-pushing-a-1-5-trillion-defense-budget-here-are-the-defense-stocks-to-watch/"
-    },
-    {
-      "headline": "Russia agrees to expand holiday pause in Ukraine fighting to include a Christmas ceasefire window, though strikes continued around the announcement and prior truces were poorly observed",
-      "themes": ["defense"],
-      "source": "aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
-    },
-    {
-      "headline": "NSA advisory urging faster shift to post-quantum cryptography, plus new fault-tolerant quantum computing research, sparks broad rally in quantum stocks (Quantinuum, IonQ, Rigetti, D-Wave)",
-      "themes": ["quantum"],
-      "source": "ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/quantinuum-shares-surge-nsa-quantum-encryption-warning-1879757"
-    },
-    {
-      "headline": "Wave of major cyberattacks hits Japan Airlines (~92k records exposed), Singapore's Changi Airport booking systems, Czech Interior Ministry network, and Germany formally attributes several incidents to Russia-linked actors",
-      "themes": ["cyber"],
-      "source": "insurancejournal.com",
-      "url": "https://www.insurancejournal.com/news/national/2026/12/08/894921.htm"
-    },
-    {
-      "headline": "Nvidia's H200 AI chip sales to China get both Beijing's and Washington's approval under tight conditions, though actual shipments reportedly remain slow to materialize",
-      "themes": ["ai", "semis"],
-      "source": "finance.yahoo.com",
-      "url": "https://finance.yahoo.com/news/chinese-authorities-approve-nvidias-h200-013235310.html"
     }
   ]
 }

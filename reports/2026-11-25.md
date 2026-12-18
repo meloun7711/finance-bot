@@ -7,21 +7,19 @@ Net direction per theme = each outlet's call (up/down × strength) weighted by h
 
 | Theme | Net tilt | Applied (×0.30) |
 |-------|---------:|----------------:|
-| ai | +0.08 | +0.024 |
-| semis | +0.08 | +0.024 |
+| tech | -0.06 | -0.018 |
+| ai | -0.04 | -0.012 |
 | financials | +0.00 | +0.000 |
+| semis | +0.00 | +0.000 |
+| materials | +0.00 | +0.000 |
 | defense | +0.00 | +0.000 |
-| quantum | +0.00 | +0.000 |
-| cyber | +0.00 | +0.000 |
 
 **Headlines (outlet → calls):**
-- Fed raises benchmark rate a quarter point to 4.00%-4.25% in unanimous Dec 9 vote, signals two more hikes likely in 2027 despite Trump pressure to cut — _financials_ (federalreserve.gov)
-- Fed, OCC and FDIC finalize overhaul of big-bank capital requirements (effective Jan 2028), modestly easing capital rules for large banks — _financials_ (federalreserve.gov)
-- Trump keeps pushing a $1.5 trillion defense budget for 2027; NDAA and funding talks pending, defense contractors seen as direct beneficiaries — _defense_ (247wallst.com)
-- Russia agrees to expand holiday pause in Ukraine fighting to include a Christmas ceasefire window, though strikes continued around the announcement and prior truces were poorly observed — _defense_ (aljazeera.com)
-- NSA advisory urging faster shift to post-quantum cryptography, plus new fault-tolerant quantum computing research, sparks broad rally in quantum stocks (Quantinuum, IonQ, Rigetti, D-Wave) — _quantum_ (ibtimes.com.au)
-- Wave of major cyberattacks hits Japan Airlines (~92k records exposed), Singapore's Changi Airport booking systems, Czech Interior Ministry network, and Germany formally attributes several incidents to Russia-linked actors — _cyber_ (insurancejournal.com)
-- Nvidia's H200 AI chip sales to China get both Beijing's and Washington's approval under tight conditions, though actual shipments reportedly remain slow to materialize — _ai, semis_ (finance.yahoo.com)
+- FOMC raises federal funds rate to 4%-4.25% in hawkish December decision — _financials_ (federalreserve.gov)
+- Nvidia pauses shipments of several export-compliant AI chips to China — _ai, semis_ (reuters.com (via stockanalysis.com))
+- AI concentration fears weigh on markets; Nasdaq ~16% below October peak — _ai, tech_ (finance.yahoo.com)
+- Governments expand critical-minerals export controls; EU moves to restrict magnet-scrap exports — _materials_ (globaltradealert.org)
+- Trump presses for $1.5 trillion defense budget at Reagan National Defense Forum — _defense_ (247wallst.com)
 
 **Outlet reliability (learned, per theme):**
 - ajc.com (overall 0.31): financials 0.20
@@ -63,23 +61,23 @@ Net direction per theme = each outlet's call (up/down × strength) weighted by h
 | 6 | **VRNS** | +0.61 | +0.61 | +0.00 | cyber |
 | 7 | **CRWD** | +0.60 | +0.60 | +0.00 | cyber |
 | 8 | **MPC** | +0.59 | +0.59 | +0.00 | energy |
-| 9 | **AMD** | +0.59 | +0.56 | +0.08 | ai,semis |
-| 10 | **DELL** | +0.59 | +0.56 | +0.08 | ai |
-| 11 | **S** | +0.58 | +0.58 | +0.00 | cyber |
-| 12 | **PSX** | +0.58 | +0.58 | +0.00 | energy |
-| 13 | **VLO** | +0.58 | +0.58 | +0.00 | energy |
-| 14 | **MRNA** | +0.57 | +0.57 | +0.00 | healthcare |
-| 15 | **QLYS** | +0.56 | +0.56 | +0.00 | cyber |
+| 9 | **S** | +0.58 | +0.58 | +0.00 | cyber |
+| 10 | **PSX** | +0.58 | +0.58 | +0.00 | energy |
+| 11 | **VLO** | +0.58 | +0.58 | +0.00 | energy |
+| 12 | **MRNA** | +0.57 | +0.57 | +0.00 | healthcare |
+| 13 | **AMD** | +0.56 | +0.56 | +0.00 | ai,semis |
+| 14 | **QLYS** | +0.56 | +0.56 | +0.00 | cyber |
+| 15 | **FTNT** | +0.56 | +0.56 | +0.00 | cyber |
 
 ## Bottom 8 — likely DOWN
+- SOUN -0.81 (ai)
+- BBAI -0.81 (ai)
 - JOBY -0.80 (space)
 - LAES -0.80 (quantum)
 - AVAV -0.78 (defense)
 - RGTI -0.78 (quantum)
-- SOUN -0.78 (ai)
-- BBAI -0.77 (ai)
 - QBTS -0.77 (quantum)
-- KTOS -0.76 (defense)
+- INDI -0.77 (semis)
 
 ## Dip-in-uptrend (strong long-term, pulling back now)
 - **GTLB** — 20d -22.2%, -22.2% off recent high
