@@ -9,17 +9,17 @@ Net direction per theme = each outlet's call (up/down × strength) weighted by h
 |-------|---------:|----------------:|
 | tech | -0.06 | -0.018 |
 | ai | -0.04 | -0.012 |
-| financials | +0.00 | +0.000 |
+| energy | +0.00 | +0.000 |
 | semis | +0.00 | +0.000 |
 | materials | +0.00 | +0.000 |
-| defense | +0.00 | +0.000 |
+| financials | +0.00 | +0.000 |
 
 **Headlines (outlet → calls):**
-- FOMC raises federal funds rate to 4%-4.25% in hawkish December decision — _financials_ (federalreserve.gov)
-- Nvidia pauses shipments of several export-compliant AI chips to China — _ai, semis_ (reuters.com (via stockanalysis.com))
-- AI concentration fears weigh on markets; Nasdaq ~16% below October peak — _ai, tech_ (finance.yahoo.com)
-- Governments expand critical-minerals export controls; EU moves to restrict magnet-scrap exports — _materials_ (globaltradealert.org)
-- Trump presses for $1.5 trillion defense budget at Reagan National Defense Forum — _defense_ (247wallst.com)
+- Oil rises as OPEC+ holds December output steady amid Iran-war tanker disruptions in the Middle East — _energy_ (reuters.com (via ctvnews.ca/staradvertiser.com))
+- TSMC November revenue surges 63.5% YoY to a record for the month on AI chip demand; full-year 2026 USD revenue growth guided near 44% — _semis, ai_ (pr.tsmc.com (TSMC official monthly revenue report))
+- Critical-minerals export controls keep expanding: EU commits to propose restricting permanent-magnet scrap exports by Q2 2027; Global Trade Alert counts 49 critical-mineral export measures announced in 2026 — _materials_ (globaltradealert.org)
+- Fed hikes to 4.00%-4.25% on Dec 9, signals more hikes ahead as inflation runs near 3.8%, despite Trump pressure — _financials_ (aljazeera.com)
+- Markets in correction: Nasdaq roughly 16% below its October peak as AI-concentration fears weigh on sentiment; S&P 500 fell 1.3% on Dec 15 — _ai, tech_ (finance.yahoo.com)
 
 **Outlet reliability (learned, per theme):**
 - ajc.com (overall 0.31): financials 0.20
