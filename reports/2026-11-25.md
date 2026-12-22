@@ -7,19 +7,19 @@ Net direction per theme = each outlet's call (up/down × strength) weighted by h
 
 | Theme | Net tilt | Applied (×0.30) |
 |-------|---------:|----------------:|
-| tech | -0.06 | -0.018 |
-| ai | -0.04 | -0.012 |
-| energy | +0.00 | +0.000 |
-| semis | +0.00 | +0.000 |
-| materials | +0.00 | +0.000 |
+| semis | +0.08 | +0.024 |
+| ai | +0.08 | +0.024 |
 | financials | +0.00 | +0.000 |
+| defense | +0.00 | +0.000 |
+| energy | +0.00 | +0.000 |
+| materials | +0.00 | +0.000 |
 
 **Headlines (outlet → calls):**
-- Oil rises as OPEC+ holds December output steady amid Iran-war tanker disruptions in the Middle East — _energy_ (reuters.com (via ctvnews.ca/staradvertiser.com))
-- TSMC November revenue surges 63.5% YoY to a record for the month on AI chip demand; full-year 2026 USD revenue growth guided near 44% — _semis, ai_ (pr.tsmc.com (TSMC official monthly revenue report))
-- Critical-minerals export controls keep expanding: EU commits to propose restricting permanent-magnet scrap exports by Q2 2027; Global Trade Alert counts 49 critical-mineral export measures announced in 2026 — _materials_ (globaltradealert.org)
-- Fed hikes to 4.00%-4.25% on Dec 9, signals more hikes ahead as inflation runs near 3.8%, despite Trump pressure — _financials_ (aljazeera.com)
-- Markets in correction: Nasdaq roughly 16% below its October peak as AI-concentration fears weigh on sentiment; S&P 500 fell 1.3% on Dec 15 — _ai, tech_ (finance.yahoo.com)
+- Fed hikes rates to 4.00%-4.25% on Dec 9 (12-0 vote) and signals more hikes in 2027 as inflation runs near 3.8%, despite Trump pressure to cut — _financials_ (federalreserve.gov)
+- Iran war escalates: oil tankers hit mines in the Strait of Hormuz and a US F-16 is shot down near Hormuz in early December — _defense, energy_ (aawsat.com (Asharq Al-Awsat))
+- Oil slides to a four-month low as record US output and a looming global supply glut outweigh ongoing Gulf tanker attacks — _energy_ (news.bgov.com (Bloomberg Government))
+- Critical-minerals export controls keep expanding: Global Trade Alert counts 49 critical-mineral export measures announced in 2026; EU commits to propose restricting permanent-magnet scrap exports by Q2 2027 — _materials_ (globaltradealert.org)
+- Memory/AI-chip rally: Micron and AMD jump on Jensen Huang comments that a memory oversupply is unlikely before 2029; Goldman Sachs upgrades Micron to Buy — _semis, ai_ (finance.yahoo.com)
 
 **Outlet reliability (learned, per theme):**
 - ajc.com (overall 0.31): financials 0.20
@@ -61,23 +61,23 @@ Net direction per theme = each outlet's call (up/down × strength) weighted by h
 | 6 | **VRNS** | +0.61 | +0.61 | +0.00 | cyber |
 | 7 | **CRWD** | +0.60 | +0.60 | +0.00 | cyber |
 | 8 | **MPC** | +0.59 | +0.59 | +0.00 | energy |
-| 9 | **S** | +0.58 | +0.58 | +0.00 | cyber |
-| 10 | **PSX** | +0.58 | +0.58 | +0.00 | energy |
-| 11 | **VLO** | +0.58 | +0.58 | +0.00 | energy |
-| 12 | **MRNA** | +0.57 | +0.57 | +0.00 | healthcare |
-| 13 | **AMD** | +0.56 | +0.56 | +0.00 | ai,semis |
-| 14 | **QLYS** | +0.56 | +0.56 | +0.00 | cyber |
-| 15 | **FTNT** | +0.56 | +0.56 | +0.00 | cyber |
+| 9 | **AMD** | +0.59 | +0.56 | +0.08 | ai,semis |
+| 10 | **DELL** | +0.59 | +0.56 | +0.08 | ai |
+| 11 | **S** | +0.58 | +0.58 | +0.00 | cyber |
+| 12 | **PSX** | +0.58 | +0.58 | +0.00 | energy |
+| 13 | **VLO** | +0.58 | +0.58 | +0.00 | energy |
+| 14 | **MRNA** | +0.57 | +0.57 | +0.00 | healthcare |
+| 15 | **QLYS** | +0.56 | +0.56 | +0.00 | cyber |
 
 ## Bottom 8 — likely DOWN
-- SOUN -0.81 (ai)
-- BBAI -0.81 (ai)
 - JOBY -0.80 (space)
 - LAES -0.80 (quantum)
 - AVAV -0.78 (defense)
 - RGTI -0.78 (quantum)
+- SOUN -0.78 (ai)
+- BBAI -0.77 (ai)
 - QBTS -0.77 (quantum)
-- INDI -0.77 (semis)
+- KTOS -0.76 (defense)
 
 ## Dip-in-uptrend (strong long-term, pulling back now)
 - **GTLB** — 20d -22.2%, -22.2% off recent high
