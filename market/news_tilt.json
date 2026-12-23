@@ -1,42 +1,35 @@
 {
   "themes": {
-    "defense": 0.4,
-    "energy": -0.3,
-    "materials": 0.3,
-    "financials": 0.2,
-    "semis": 0.4,
-    "ai": 0.3
+    "semis": -0.4,
+    "ai": -0.3,
+    "tech": -0.2,
+    "materials": 0.5,
+    "energy": -0.2
   },
   "events": [
     {
-      "headline": "Fed hikes rates to 4.00%-4.25% on Dec 9 (12-0 vote) and signals more hikes in 2027 as inflation runs near 3.8%, despite Trump pressure to cut",
-      "themes": ["financials"],
-      "source": "federalreserve.gov",
-      "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+      "headline": "US House passes AI chip export-restriction bill 331-0 (following Senate passage); chip stocks sell off as bill awaits Trump's signature (Nvidia -3.7%, AMD -7.4%, Broadcom -4.4%)",
+      "themes": ["semis", "ai", "tech"],
+      "source": "washingtontimes.com",
+      "url": "https://washingtontimes.com/news/2026/dec/22/drops-nvidia-chip-stocks-threaten-wall-streets-four-day-winning"
     },
     {
-      "headline": "Iran war escalates: oil tankers hit mines in the Strait of Hormuz and a US F-16 is shot down near Hormuz in early December",
-      "themes": ["defense", "energy"],
-      "source": "aawsat.com (Asharq Al-Awsat)",
-      "url": "https://english.aawsat.com/node/5340739"
-    },
-    {
-      "headline": "Oil slides to a four-month low as record US output and a looming global supply glut outweigh ongoing Gulf tanker attacks",
-      "themes": ["energy"],
-      "source": "news.bgov.com (Bloomberg Government)",
-      "url": "https://news.bgov.com/banking-law/oil-near-four-month-low-as-glut-outlook-outweighs-hormuz-risks"
-    },
-    {
-      "headline": "Critical-minerals export controls keep expanding: Global Trade Alert counts 49 critical-mineral export measures announced in 2026; EU commits to propose restricting permanent-magnet scrap exports by Q2 2027",
-      "themes": ["materials"],
-      "source": "globaltradealert.org",
-      "url": "https://globaltradealert.org/blog/export-controls-on-critical-minerals-from-the-mine-to-foreign-factories"
-    },
-    {
-      "headline": "Memory/AI-chip rally: Micron and AMD jump on Jensen Huang comments that a memory oversupply is unlikely before 2029; Goldman Sachs upgrades Micron to Buy",
+      "headline": "Trump declines to commit to signing the AI chip export bill, warns it could 'likely cause a large-scale trade war, and worse' and could drive chip stocks down 'very substantially'",
       "themes": ["semis", "ai"],
-      "source": "finance.yahoo.com",
-      "url": "https://finance.yahoo.com/news/micron-vs-nvidia-one-ai-200500396.html"
+      "source": "cnbc.com",
+      "url": "https://cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+    },
+    {
+      "headline": "Reuters exclusive: China weighs sweeping new rare-earth export curbs, including a possible outright ban on some elements, in retaliation for the US chip bill; rare-earth miners surge premarket",
+      "themes": ["materials"],
+      "source": "reuters.com (via bnnbloomberg.ca)",
+      "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"
+    },
+    {
+      "headline": "Oil slips (~3%, Brent near $90.66) as Trump signals no immediate strikes on Iran, even as Iran's IRGC claims further tanker mine incidents in the Strait of Hormuz; US CENTCOM has disputed similar past Iranian claims, so treat the incident count as unverified",
+      "themes": ["energy"],
+      "source": "finscans.com",
+      "url": "https://finscans.com/news/2026/12/23/iran-reports-third-tanker-fire-in-24-hours-near-strait-of"
     }
   ]
 }

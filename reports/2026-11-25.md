@@ -7,19 +7,17 @@ Net direction per theme = each outlet's call (up/down × strength) weighted by h
 
 | Theme | Net tilt | Applied (×0.30) |
 |-------|---------:|----------------:|
-| semis | +0.08 | +0.024 |
-| ai | +0.08 | +0.024 |
-| financials | +0.00 | +0.000 |
-| defense | +0.00 | +0.000 |
-| energy | +0.00 | +0.000 |
+| semis | -0.28 | -0.084 |
+| ai | -0.28 | -0.084 |
+| tech | +0.00 | +0.000 |
 | materials | +0.00 | +0.000 |
+| energy | +0.00 | +0.000 |
 
 **Headlines (outlet → calls):**
-- Fed hikes rates to 4.00%-4.25% on Dec 9 (12-0 vote) and signals more hikes in 2027 as inflation runs near 3.8%, despite Trump pressure to cut — _financials_ (federalreserve.gov)
-- Iran war escalates: oil tankers hit mines in the Strait of Hormuz and a US F-16 is shot down near Hormuz in early December — _defense, energy_ (aawsat.com (Asharq Al-Awsat))
-- Oil slides to a four-month low as record US output and a looming global supply glut outweigh ongoing Gulf tanker attacks — _energy_ (news.bgov.com (Bloomberg Government))
-- Critical-minerals export controls keep expanding: Global Trade Alert counts 49 critical-mineral export measures announced in 2026; EU commits to propose restricting permanent-magnet scrap exports by Q2 2027 — _materials_ (globaltradealert.org)
-- Memory/AI-chip rally: Micron and AMD jump on Jensen Huang comments that a memory oversupply is unlikely before 2029; Goldman Sachs upgrades Micron to Buy — _semis, ai_ (finance.yahoo.com)
+- US House passes AI chip export-restriction bill 331-0 (following Senate passage); chip stocks sell off as bill awaits Trump's signature (Nvidia -3.7%, AMD -7.4%, Broadcom -4.4%) — _semis, ai, tech_ (washingtontimes.com)
+- Trump declines to commit to signing the AI chip export bill, warns it could 'likely cause a large-scale trade war, and worse' and could drive chip stocks down 'very substantially' — _semis, ai_ (cnbc.com)
+- Reuters exclusive: China weighs sweeping new rare-earth export curbs, including a possible outright ban on some elements, in retaliation for the US chip bill; rare-earth miners surge premarket — _materials_ (reuters.com (via bnnbloomberg.ca))
+- Oil slips (~3%, Brent near $90.66) as Trump signals no immediate strikes on Iran, even as Iran's IRGC claims further tanker mine incidents in the Strait of Hormuz; US CENTCOM has disputed similar past Iranian claims, so treat the incident count as unverified — _energy_ (finscans.com)
 
 **Outlet reliability (learned, per theme):**
 - ajc.com (overall 0.31): financials 0.20
@@ -61,23 +59,23 @@ Net direction per theme = each outlet's call (up/down × strength) weighted by h
 | 6 | **VRNS** | +0.61 | +0.61 | +0.00 | cyber |
 | 7 | **CRWD** | +0.60 | +0.60 | +0.00 | cyber |
 | 8 | **MPC** | +0.59 | +0.59 | +0.00 | energy |
-| 9 | **AMD** | +0.59 | +0.56 | +0.08 | ai,semis |
-| 10 | **DELL** | +0.59 | +0.56 | +0.08 | ai |
-| 11 | **S** | +0.58 | +0.58 | +0.00 | cyber |
-| 12 | **PSX** | +0.58 | +0.58 | +0.00 | energy |
-| 13 | **VLO** | +0.58 | +0.58 | +0.00 | energy |
-| 14 | **MRNA** | +0.57 | +0.57 | +0.00 | healthcare |
-| 15 | **QLYS** | +0.56 | +0.56 | +0.00 | cyber |
+| 9 | **S** | +0.58 | +0.58 | +0.00 | cyber |
+| 10 | **PSX** | +0.58 | +0.58 | +0.00 | energy |
+| 11 | **VLO** | +0.58 | +0.58 | +0.00 | energy |
+| 12 | **MRNA** | +0.57 | +0.57 | +0.00 | healthcare |
+| 13 | **QLYS** | +0.56 | +0.56 | +0.00 | cyber |
+| 14 | **FTNT** | +0.56 | +0.56 | +0.00 | cyber |
+| 15 | **QMCO** | +0.54 | +0.54 | +0.00 | quantum |
 
 ## Bottom 8 — likely DOWN
+- SOUN -0.88 (ai)
+- BBAI -0.88 (ai)
+- INDI -0.85 (semis)
 - JOBY -0.80 (space)
 - LAES -0.80 (quantum)
 - AVAV -0.78 (defense)
 - RGTI -0.78 (quantum)
-- SOUN -0.78 (ai)
-- BBAI -0.77 (ai)
 - QBTS -0.77 (quantum)
-- KTOS -0.76 (defense)
 
 ## Dip-in-uptrend (strong long-term, pulling back now)
 - **GTLB** — 20d -22.2%, -22.2% off recent high
