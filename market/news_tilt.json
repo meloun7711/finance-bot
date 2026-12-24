@@ -1,35 +1,32 @@
 {
-  "themes": {
-    "semis": -0.4,
-    "ai": -0.3,
-    "tech": -0.2,
-    "materials": 0.5,
-    "energy": -0.2
-  },
+  "as_of": "2026-12-24",
   "events": [
     {
-      "headline": "US House passes AI chip export-restriction bill 331-0 (following Senate passage); chip stocks sell off as bill awaits Trump's signature (Nvidia -3.7%, AMD -7.4%, Broadcom -4.4%)",
-      "themes": ["semis", "ai", "tech"],
-      "source": "washingtontimes.com",
-      "url": "https://washingtontimes.com/news/2026/dec/22/drops-nvidia-chip-stocks-threaten-wall-streets-four-day-winning"
+      "headline": "US House passes Export Controls Modernization Act of 2026 (331-0, following unanimous Senate passage) restricting advanced AI chip sales to China; bill now awaits Trump's signature. Trump is noncommittal ('we'll see') and warns it could cause a 'large-scale trade war, and worse'; chip stocks fell on the uncertainty.",
+      "source": "abcnews.com",
+      "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
+      "calls": [
+        {"theme": "semis", "dir": "down", "strength": "strong"},
+        {"theme": "ai", "dir": "down", "strength": "moderate"}
+      ]
     },
     {
-      "headline": "Trump declines to commit to signing the AI chip export bill, warns it could 'likely cause a large-scale trade war, and worse' and could drive chip stocks down 'very substantially'",
-      "themes": ["semis", "ai"],
-      "source": "cnbc.com",
-      "url": "https://cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+      "headline": "China's Commerce Ministry (MOFCOM) vows 'resolute' countermeasures if the US chip export bill takes effect; analysts flag China's rare-earth/critical-minerals leverage as the likely retaliation channel, with allies (e.g. ASML) voicing concern over supply-chain disruption.",
+      "source": "scmp.com",
+      "url": "https://www.scmp.com/economy/china-economy/article/3377635/china-threatens-countermeasures-if-us-passes-sweeping-new-tech-controls",
+      "calls": [
+        {"theme": "materials", "dir": "up", "strength": "moderate"},
+        {"theme": "semis", "dir": "down", "strength": "mild"}
+      ]
     },
     {
-      "headline": "Reuters exclusive: China weighs sweeping new rare-earth export curbs, including a possible outright ban on some elements, in retaliation for the US chip bill; rare-earth miners surge premarket",
-      "themes": ["materials"],
-      "source": "reuters.com (via bnnbloomberg.ca)",
-      "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"
-    },
-    {
-      "headline": "Oil slips (~3%, Brent near $90.66) as Trump signals no immediate strikes on Iran, even as Iran's IRGC claims further tanker mine incidents in the Strait of Hormuz; US CENTCOM has disputed similar past Iranian claims, so treat the incident count as unverified",
-      "themes": ["energy"],
-      "source": "finscans.com",
-      "url": "https://finscans.com/news/2026/12/23/iran-reports-third-tanker-fire-in-24-hours-near-strait-of"
+      "headline": "Wall Street notched a fourth straight session of gains (Dec 21), with the S&P 500 at its highest close since Dec 3, as megacap tech stocks rallied and offset weakness in chip stocks tied to the export-bill overhang.",
+      "source": "reuters.com",
+      "url": "https://gvwire.com/2026/12/21/wall-street-eyes-fourth-day-of-gains-as-megacaps-rally-offset-chip-weakness/",
+      "calls": [
+        {"theme": "tech", "dir": "up", "strength": "moderate"},
+        {"theme": "semis", "dir": "down", "strength": "mild"}
+      ]
     }
   ]
 }

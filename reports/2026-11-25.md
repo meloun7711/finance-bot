@@ -7,17 +7,15 @@ Net direction per theme = each outlet's call (up/down × strength) weighted by h
 
 | Theme | Net tilt | Applied (×0.30) |
 |-------|---------:|----------------:|
-| semis | -0.28 | -0.084 |
-| ai | -0.28 | -0.084 |
-| tech | +0.00 | +0.000 |
+| semis | +0.00 | +0.000 |
+| ai | +0.00 | +0.000 |
 | materials | +0.00 | +0.000 |
-| energy | +0.00 | +0.000 |
+| tech | +0.00 | +0.000 |
 
 **Headlines (outlet → calls):**
-- US House passes AI chip export-restriction bill 331-0 (following Senate passage); chip stocks sell off as bill awaits Trump's signature (Nvidia -3.7%, AMD -7.4%, Broadcom -4.4%) — _semis, ai, tech_ (washingtontimes.com)
-- Trump declines to commit to signing the AI chip export bill, warns it could 'likely cause a large-scale trade war, and worse' and could drive chip stocks down 'very substantially' — _semis, ai_ (cnbc.com)
-- Reuters exclusive: China weighs sweeping new rare-earth export curbs, including a possible outright ban on some elements, in retaliation for the US chip bill; rare-earth miners surge premarket — _materials_ (reuters.com (via bnnbloomberg.ca))
-- Oil slips (~3%, Brent near $90.66) as Trump signals no immediate strikes on Iran, even as Iran's IRGC claims further tanker mine incidents in the Strait of Hormuz; US CENTCOM has disputed similar past Iranian claims, so treat the incident count as unverified — _energy_ (finscans.com)
+- US House passes Export Controls Modernization Act of 2026 (331-0, following unanimous Senate passage) restricting advanced AI chip sales to China; bill now awaits Trump's signature. Trump is noncommittal ('we'll see') and warns it could cause a 'large-scale trade war, and worse'; chip stocks fell on the uncertainty. — _semis down/strong, ai down/moderate_ (abcnews.com)
+- China's Commerce Ministry (MOFCOM) vows 'resolute' countermeasures if the US chip export bill takes effect; analysts flag China's rare-earth/critical-minerals leverage as the likely retaliation channel, with allies (e.g. ASML) voicing concern over supply-chain disruption. — _materials up/moderate, semis down/mild_ (scmp.com)
+- Wall Street notched a fourth straight session of gains (Dec 21), with the S&P 500 at its highest close since Dec 3, as megacap tech stocks rallied and offset weakness in chip stocks tied to the export-bill overhang. — _tech up/moderate, semis down/mild_ (reuters.com)
 
 **Outlet reliability (learned, per theme):**
 - ajc.com (overall 0.31): financials 0.20
@@ -63,19 +61,19 @@ Net direction per theme = each outlet's call (up/down × strength) weighted by h
 | 10 | **PSX** | +0.58 | +0.58 | +0.00 | energy |
 | 11 | **VLO** | +0.58 | +0.58 | +0.00 | energy |
 | 12 | **MRNA** | +0.57 | +0.57 | +0.00 | healthcare |
-| 13 | **QLYS** | +0.56 | +0.56 | +0.00 | cyber |
-| 14 | **FTNT** | +0.56 | +0.56 | +0.00 | cyber |
-| 15 | **QMCO** | +0.54 | +0.54 | +0.00 | quantum |
+| 13 | **AMD** | +0.56 | +0.56 | +0.00 | ai,semis |
+| 14 | **DELL** | +0.56 | +0.56 | +0.00 | ai |
+| 15 | **QLYS** | +0.56 | +0.56 | +0.00 | cyber |
 
 ## Bottom 8 — likely DOWN
-- SOUN -0.88 (ai)
-- BBAI -0.88 (ai)
-- INDI -0.85 (semis)
+- SOUN -0.80 (ai)
 - JOBY -0.80 (space)
+- BBAI -0.80 (ai)
 - LAES -0.80 (quantum)
 - AVAV -0.78 (defense)
 - RGTI -0.78 (quantum)
 - QBTS -0.77 (quantum)
+- INDI -0.77 (semis)
 
 ## Dip-in-uptrend (strong long-term, pulling back now)
 - **GTLB** — 20d -22.2%, -22.2% off recent high
