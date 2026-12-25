@@ -7,15 +7,21 @@ Net direction per theme = each outlet's call (up/down × strength) weighted by h
 
 | Theme | Net tilt | Applied (×0.30) |
 |-------|---------:|----------------:|
+| tech | +0.06 | +0.018 |
+| financials | +0.00 | +0.000 |
 | semis | +0.00 | +0.000 |
-| ai | +0.00 | +0.000 |
 | materials | +0.00 | +0.000 |
-| tech | +0.00 | +0.000 |
+| ai | +0.00 | +0.000 |
+| energy | +0.00 | +0.000 |
 
 **Headlines (outlet → calls):**
-- US House passes Export Controls Modernization Act of 2026 (331-0, following unanimous Senate passage) restricting advanced AI chip sales to China; bill now awaits Trump's signature. Trump is noncommittal ('we'll see') and warns it could cause a 'large-scale trade war, and worse'; chip stocks fell on the uncertainty. — _semis down/strong, ai down/moderate_ (abcnews.com)
-- China's Commerce Ministry (MOFCOM) vows 'resolute' countermeasures if the US chip export bill takes effect; analysts flag China's rare-earth/critical-minerals leverage as the likely retaliation channel, with allies (e.g. ASML) voicing concern over supply-chain disruption. — _materials up/moderate, semis down/mild_ (scmp.com)
-- Wall Street notched a fourth straight session of gains (Dec 21), with the S&P 500 at its highest close since Dec 3, as megacap tech stocks rallied and offset weakness in chip stocks tied to the export-bill overhang. — _tech up/moderate, semis down/mild_ (reuters.com)
+- Fed hikes rates 25bp to 4.00%-4.25% (Dec 9) and signals two more 2027 hikes; Nov core PCE confirmed Dec 23 at 3.4% y/y, a 3-year high, still well above the 2% target. — _financials_ (stockanalysis.com)
+- US House passes Export Controls Modernization Act of 2026 (331-0) restricting advanced AI chip sales to China; Trump has until Jan 1, 2027 to sign and remains noncommittal ('we'll see'). — _semis_ (abcnews.com)
+- China's Commerce Ministry (MOFCOM) vows 'resolute' countermeasures if the US chip export bill is signed, with analysts flagging China's rare-earth/critical-minerals leverage as the likely retaliation channel. — _materials, semis_ (scmp.com)
+- AI hardware demand stays very strong into year-end: TSMC November revenue +64% y/y on AI demand, Micron revenue +379% y/y on AI data-center buildout, Broadcom raises 2027 AI chip revenue outlook to $125bn. — _ai, semis_ (distillintelligence.com)
+- Wall Street's tech-led rally extends to a fourth straight session (Dec 21-22) with Nvidia anchoring an AI-stock rebound that offsets chip-export-bill weakness in semiconductor names. — _tech_ (finance.yahoo.com)
+- EU Commission commits (Dec 9) to propose restricting exports of rare-earth permanent-magnet scrap by Q2 2027, part of a wider wave of critical-minerals export controls (49 announced globally by Nov 30). — _materials_ (globaltradealert.org)
+- Brent crude stays pressured by 2027 oversupply fears even as Gulf/Iran-war-related disruptions curb some OPEC+ output; OPEC+ held December quotas steady. — _energy_ (oilprice.com)
 
 **Outlet reliability (learned, per theme):**
 - ajc.com (overall 0.31): financials 0.20
@@ -49,7 +55,7 @@ Net direction per theme = each outlet's call (up/down × strength) weighted by h
 ## Top 15 — likely UP (news-adjusted)
 | # | Ticker | Decision | Structural | News | Themes |
 |---|--------|---------:|-----------:|-----:|--------|
-| 1 | **PANW** | +0.63 | +0.63 | +0.00 | tech,cyber |
+| 1 | **PANW** | +0.65 | +0.63 | +0.06 | tech,cyber |
 | 2 | **TGT** | +0.63 | +0.63 | +0.00 | industrial_consumer |
 | 3 | **OKTA** | +0.62 | +0.62 | +0.00 | cyber |
 | 4 | **SAIC** | +0.62 | +0.62 | +0.00 | defense |

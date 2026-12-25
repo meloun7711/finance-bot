@@ -1,32 +1,55 @@
 {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
+  "themes": {
+    "financials": -0.3,
+    "semis": -0.1,
+    "ai": 0.3,
+    "tech": 0.2,
+    "materials": 0.4,
+    "energy": -0.2
+  },
   "events": [
     {
-      "headline": "US House passes Export Controls Modernization Act of 2026 (331-0, following unanimous Senate passage) restricting advanced AI chip sales to China; bill now awaits Trump's signature. Trump is noncommittal ('we'll see') and warns it could cause a 'large-scale trade war, and worse'; chip stocks fell on the uncertainty.",
+      "headline": "Fed hikes rates 25bp to 4.00%-4.25% (Dec 9) and signals two more 2027 hikes; Nov core PCE confirmed Dec 23 at 3.4% y/y, a 3-year high, still well above the 2% target.",
+      "themes": ["financials"],
+      "source": "stockanalysis.com",
+      "url": "https://stockanalysis.com/news/us-pce-inflation-november-2026/"
+    },
+    {
+      "headline": "US House passes Export Controls Modernization Act of 2026 (331-0) restricting advanced AI chip sales to China; Trump has until Jan 1, 2027 to sign and remains noncommittal ('we'll see').",
+      "themes": ["semis"],
       "source": "abcnews.com",
-      "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
-      "calls": [
-        {"theme": "semis", "dir": "down", "strength": "strong"},
-        {"theme": "ai", "dir": "down", "strength": "moderate"}
-      ]
+      "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
     },
     {
-      "headline": "China's Commerce Ministry (MOFCOM) vows 'resolute' countermeasures if the US chip export bill takes effect; analysts flag China's rare-earth/critical-minerals leverage as the likely retaliation channel, with allies (e.g. ASML) voicing concern over supply-chain disruption.",
+      "headline": "China's Commerce Ministry (MOFCOM) vows 'resolute' countermeasures if the US chip export bill is signed, with analysts flagging China's rare-earth/critical-minerals leverage as the likely retaliation channel.",
+      "themes": ["materials", "semis"],
       "source": "scmp.com",
-      "url": "https://www.scmp.com/economy/china-economy/article/3377635/china-threatens-countermeasures-if-us-passes-sweeping-new-tech-controls",
-      "calls": [
-        {"theme": "materials", "dir": "up", "strength": "moderate"},
-        {"theme": "semis", "dir": "down", "strength": "mild"}
-      ]
+      "url": "https://www.scmp.com/economy/china-economy/article/3377635/china-threatens-countermeasures-if-us-passes-sweeping-new-tech-controls"
     },
     {
-      "headline": "Wall Street notched a fourth straight session of gains (Dec 21), with the S&P 500 at its highest close since Dec 3, as megacap tech stocks rallied and offset weakness in chip stocks tied to the export-bill overhang.",
-      "source": "reuters.com",
-      "url": "https://gvwire.com/2026/12/21/wall-street-eyes-fourth-day-of-gains-as-megacaps-rally-offset-chip-weakness/",
-      "calls": [
-        {"theme": "tech", "dir": "up", "strength": "moderate"},
-        {"theme": "semis", "dir": "down", "strength": "mild"}
-      ]
+      "headline": "AI hardware demand stays very strong into year-end: TSMC November revenue +64% y/y on AI demand, Micron revenue +379% y/y on AI data-center buildout, Broadcom raises 2027 AI chip revenue outlook to $125bn.",
+      "themes": ["ai", "semis"],
+      "source": "distillintelligence.com",
+      "url": "https://distillintelligence.com/briefings/semiconductors-ai-chips-2026-12-11"
+    },
+    {
+      "headline": "Wall Street's tech-led rally extends to a fourth straight session (Dec 21-22) with Nvidia anchoring an AI-stock rebound that offsets chip-export-bill weakness in semiconductor names.",
+      "themes": ["tech"],
+      "source": "finance.yahoo.com",
+      "url": "https://finance.yahoo.com/news/stock-market-today-dec-22-223050501.html"
+    },
+    {
+      "headline": "EU Commission commits (Dec 9) to propose restricting exports of rare-earth permanent-magnet scrap by Q2 2027, part of a wider wave of critical-minerals export controls (49 announced globally by Nov 30).",
+      "themes": ["materials"],
+      "source": "globaltradealert.org",
+      "url": "https://globaltradealert.org/blog/export-controls-on-critical-minerals-from-the-mine-to-foreign-factories"
+    },
+    {
+      "headline": "Brent crude stays pressured by 2027 oversupply fears even as Gulf/Iran-war-related disruptions curb some OPEC+ output; OPEC+ held December quotas steady.",
+      "themes": ["energy"],
+      "source": "oilprice.com",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Buckles-Under-the-Weight-of-2027-Oversupply-Fears.amp.html"
     }
   ]
 }
