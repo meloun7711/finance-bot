@@ -8,20 +8,20 @@ Net direction per theme = each outlet's call (up/down × strength) weighted by h
 | Theme | Net tilt | Applied (×0.30) |
 |-------|---------:|----------------:|
 | tech | +0.06 | +0.018 |
-| financials | +0.00 | +0.000 |
 | semis | +0.00 | +0.000 |
 | materials | +0.00 | +0.000 |
+| financials | +0.00 | +0.000 |
 | ai | +0.00 | +0.000 |
 | energy | +0.00 | +0.000 |
+| defense | +0.00 | +0.000 |
 
 **Headlines (outlet → calls):**
-- Fed hikes rates 25bp to 4.00%-4.25% (Dec 9) and signals two more 2027 hikes; Nov core PCE confirmed Dec 23 at 3.4% y/y, a 3-year high, still well above the 2% target. — _financials_ (stockanalysis.com)
-- US House passes Export Controls Modernization Act of 2026 (331-0) restricting advanced AI chip sales to China; Trump has until Jan 1, 2027 to sign and remains noncommittal ('we'll see'). — _semis_ (abcnews.com)
-- China's Commerce Ministry (MOFCOM) vows 'resolute' countermeasures if the US chip export bill is signed, with analysts flagging China's rare-earth/critical-minerals leverage as the likely retaliation channel. — _materials, semis_ (scmp.com)
+- Trump confirms (Dec 24) he will sign the Export Controls Modernization Act of 2026 (passed House 331-0, Senate unanimously) restricting advanced AI chip sales to China; Beijing's Foreign Ministry calls it a serious departure from the Trump-Xi understanding and vows 'resolute countermeasures'. — _semis, materials_ (scmp.com)
+- Fed hiked rates 25bp to 4.00%-4.25% on Dec 9 and signaled two more 2027 hikes; Nov core PCE confirmed Dec 23 at 3.4% y/y, a 3-year high, still well above the 2% target. — _financials_ (stockanalysis.com)
 - AI hardware demand stays very strong into year-end: TSMC November revenue +64% y/y on AI demand, Micron revenue +379% y/y on AI data-center buildout, Broadcom raises 2027 AI chip revenue outlook to $125bn. — _ai, semis_ (distillintelligence.com)
-- Wall Street's tech-led rally extends to a fourth straight session (Dec 21-22) with Nvidia anchoring an AI-stock rebound that offsets chip-export-bill weakness in semiconductor names. — _tech_ (finance.yahoo.com)
-- EU Commission commits (Dec 9) to propose restricting exports of rare-earth permanent-magnet scrap by Q2 2027, part of a wider wave of critical-minerals export controls (49 announced globally by Nov 30). — _materials_ (globaltradealert.org)
-- Brent crude stays pressured by 2027 oversupply fears even as Gulf/Iran-war-related disruptions curb some OPEC+ output; OPEC+ held December quotas steady. — _energy_ (oilprice.com)
+- Oil volatile into year-end: Brent spiked toward ~$93 on Dec 17 and Dec 22 after Iran-linked tanker attacks widened across the Gulf, Hormuz and Red Sea, then fell 3.5% on Dec 23 to ~$88.6 after Trump signaled no immediate plan to resume strikes on Iran; OPEC+ held December quotas steady amid 2027 oversupply worries. — _energy, defense_ (oilprice.com)
+- EU Commission commits (Dec 9) to propose restricting exports of rare-earth permanent-magnet scrap by Q2 2027, part of a wider wave of critical-minerals export controls (49 announced globally by Nov 30); China kept its rare-earth licensing regime intact at the mid-December G20 summit. — _materials_ (globaltradealert.org)
+- Wall Street's tech-led rally extends with Nvidia anchoring an AI-stock rebound (Dec 21-22) that offsets chip-export-bill-related weakness in semiconductor names. — _tech_ (finance.yahoo.com)
 
 **Outlet reliability (learned, per theme):**
 - ajc.com (overall 0.31): financials 0.20
