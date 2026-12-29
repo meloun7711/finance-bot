@@ -1,26 +1,26 @@
 {
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "themes": {
     "financials": -0.3,
-    "semis": -0.2,
+    "semis": -0.1,
     "ai": 0.3,
-    "tech": 0.2,
+    "tech": 0.15,
     "materials": 0.4,
-    "energy": -0.1,
-    "defense": 0.2
+    "energy": 0.15,
+    "defense": 0.25
   },
   "events": [
     {
-      "headline": "Trump confirms (Dec 24) he will sign the Export Controls Modernization Act of 2026 (passed House 331-0, Senate unanimously) restricting advanced AI chip sales to China; Beijing's Foreign Ministry calls it a serious departure from the Trump-Xi understanding and vows 'resolute countermeasures'.",
-      "themes": ["semis", "materials"],
-      "source": "scmp.com",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures"
+      "headline": "Fed hiked rates 25bp to 4.00%-4.25% on Dec 9, second hike of the year, and signaled more hikes ahead as Nov core PCE held at a elevated 3.4% y/y; Chair Warsh tied the move to inflation still well above the 2% target.",
+      "themes": ["financials"],
+      "source": "advisorperspectives.com",
+      "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/09/feds-interest-rate-decision-december-9-2026?topic=inflation"
     },
     {
-      "headline": "Fed hiked rates 25bp to 4.00%-4.25% on Dec 9 and signaled two more 2027 hikes; Nov core PCE confirmed Dec 23 at 3.4% y/y, a 3-year high, still well above the 2% target.",
-      "themes": ["financials"],
-      "source": "stockanalysis.com",
-      "url": "https://stockanalysis.com/news/us-pce-inflation-november-2026/"
+      "headline": "Congress passed (331-0 House, unanimous Senate) and Trump confirmed (Dec 24-25) he will sign the Export Controls Modernization Act, tightening China's access to advanced AI chips; Beijing threatens retaliation including rare-earth export curbs, and the EU and Japan have criticized the move over lost sales.",
+      "themes": ["semis", "materials"],
+      "source": "aljazeera.com",
+      "url": "https://aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
     },
     {
       "headline": "AI hardware demand stays very strong into year-end: TSMC November revenue +64% y/y on AI demand, Micron revenue +379% y/y on AI data-center buildout, Broadcom raises 2027 AI chip revenue outlook to $125bn.",
@@ -29,19 +29,19 @@
       "url": "https://distillintelligence.com/briefings/semiconductors-ai-chips-2026-12-11"
     },
     {
-      "headline": "Oil volatile into year-end: Brent spiked toward ~$93 on Dec 17 and Dec 22 after Iran-linked tanker attacks widened across the Gulf, Hormuz and Red Sea, then fell 3.5% on Dec 23 to ~$88.6 after Trump signaled no immediate plan to resume strikes on Iran; OPEC+ held December quotas steady amid 2027 oversupply worries.",
+      "headline": "Oil stayed volatile through mid-to-late December: Brent spiked toward ~$93 on Dec 17 and Dec 22 after Iran-linked tanker attacks widened across the Gulf, Hormuz and Red Sea, then eased to ~$88.6 after Trump signaled no immediate plan to resume strikes on Iran; OPEC+ held quotas steady amid 2027 oversupply worries, capping further upside.",
       "themes": ["energy", "defense"],
       "source": "oilprice.com",
       "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Buckles-Under-the-Weight-of-2027-Oversupply-Fears.amp.html"
     },
     {
-      "headline": "EU Commission commits (Dec 9) to propose restricting exports of rare-earth permanent-magnet scrap by Q2 2027, part of a wider wave of critical-minerals export controls (49 announced globally by Nov 30); China kept its rare-earth licensing regime intact at the mid-December G20 summit.",
+      "headline": "Global wave of critical-minerals export controls continues: 49 new controls announced worldwide through Nov 30; EU Commission committed (Dec 9) to propose restricting rare-earth permanent-magnet scrap exports by Q2 2027; China kept its own rare-earth licensing regime intact at the mid-December G20 summit.",
       "themes": ["materials"],
       "source": "globaltradealert.org",
       "url": "https://globaltradealert.org/blog/export-controls-on-critical-minerals-from-the-mine-to-foreign-factories"
     },
     {
-      "headline": "Wall Street's tech-led rally extends with Nvidia anchoring an AI-stock rebound (Dec 21-22) that offsets chip-export-bill-related weakness in semiconductor names.",
+      "headline": "Wall Street's tech-led rally continues into year-end, with AI-stock strength offsetting China chip-export-bill-related weakness in broader semiconductor names.",
       "themes": ["tech"],
       "source": "finance.yahoo.com",
       "url": "https://finance.yahoo.com/news/stock-market-today-dec-22-223050501.html"
