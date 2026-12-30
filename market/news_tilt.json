@@ -1,50 +1,42 @@
 {
-  "as_of": "2026-12-29",
   "themes": {
-    "financials": -0.3,
-    "semis": -0.1,
-    "ai": 0.3,
+    "financials": 0.3,
+    "defense": -0.3,
+    "energy": -0.2,
+    "semis": -0.15,
     "tech": 0.15,
-    "materials": 0.4,
-    "energy": 0.15,
-    "defense": 0.25
+    "industrial_consumer": 0.15
   },
   "events": [
     {
-      "headline": "Fed hiked rates 25bp to 4.00%-4.25% on Dec 9, second hike of the year, and signaled more hikes ahead as Nov core PCE held at a elevated 3.4% y/y; Chair Warsh tied the move to inflation still well above the 2% target.",
+      "headline": "Fed raises rates to 4.00%-4.25%, signals more hikes as inflation runs at 3.8%",
       "themes": ["financials"],
-      "source": "advisorperspectives.com",
-      "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/09/feds-interest-rate-decision-december-9-2026?topic=inflation"
+      "source": "opb.org",
+      "url": "https://www.opb.org/article/2026/12/09/federal-reserve-raises-interest-rate-despite-trump-pressure/"
     },
     {
-      "headline": "Congress passed (331-0 House, unanimous Senate) and Trump confirmed (Dec 24-25) he will sign the Export Controls Modernization Act, tightening China's access to advanced AI chips; Beijing threatens retaliation including rare-earth export curbs, and the EU and Japan have criticized the move over lost sales.",
-      "themes": ["semis", "materials"],
+      "headline": "US and China agree to extend trade truce six months, to July 10, 2027, after Trump-Xi G20 meeting",
+      "themes": ["tech", "semis", "industrial_consumer"],
+      "source": "wect.com (AP)",
+      "url": "https://www.wect.com/2026/12/23/us-china-agree-extend-trade-truce-6-months/?outputType=amp"
+    },
+    {
+      "headline": "Russia and Ukraine begin Christmas ceasefire after Trump-brokered holiday truce deal",
+      "themes": ["defense", "energy"],
       "source": "aljazeera.com",
-      "url": "https://aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
     },
     {
-      "headline": "AI hardware demand stays very strong into year-end: TSMC November revenue +64% y/y on AI demand, Micron revenue +379% y/y on AI data-center buildout, Broadcom raises 2027 AI chip revenue outlook to $125bn.",
-      "themes": ["ai", "semis"],
-      "source": "distillintelligence.com",
-      "url": "https://distillintelligence.com/briefings/semiconductors-ai-chips-2026-12-11"
+      "headline": "Russia, Ukraine agree to three holiday ceasefires covering Christmas, New Year, and Orthodox Christmas",
+      "themes": ["defense"],
+      "source": "thedefensepost.com",
+      "url": "https://thedefensepost.com/2026/12/12/russia-ukraine-back-holiday-ceasefires-over-new-year-orthodox-christmas/"
     },
     {
-      "headline": "Oil stayed volatile through mid-to-late December: Brent spiked toward ~$93 on Dec 17 and Dec 22 after Iran-linked tanker attacks widened across the Gulf, Hormuz and Red Sea, then eased to ~$88.6 after Trump signaled no immediate plan to resume strikes on Iran; OPEC+ held quotas steady amid 2027 oversupply worries, capping further upside.",
-      "themes": ["energy", "defense"],
-      "source": "oilprice.com",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Buckles-Under-the-Weight-of-2027-Oversupply-Fears.amp.html"
-    },
-    {
-      "headline": "Global wave of critical-minerals export controls continues: 49 new controls announced worldwide through Nov 30; EU Commission committed (Dec 9) to propose restricting rare-earth permanent-magnet scrap exports by Q2 2027; China kept its own rare-earth licensing regime intact at the mid-December G20 summit.",
-      "themes": ["materials"],
-      "source": "globaltradealert.org",
-      "url": "https://globaltradealert.org/blog/export-controls-on-critical-minerals-from-the-mine-to-foreign-factories"
-    },
-    {
-      "headline": "Wall Street's tech-led rally continues into year-end, with AI-stock strength offsetting China chip-export-bill-related weakness in broader semiconductor names.",
-      "themes": ["tech"],
-      "source": "finance.yahoo.com",
-      "url": "https://finance.yahoo.com/news/stock-market-today-dec-22-223050501.html"
+      "headline": "Micron beats Q1 FY2027 revenue/EPS estimates but shares fall on margin-path and growth-rate concerns",
+      "themes": ["semis"],
+      "source": "investinglive.com",
+      "url": "https://investinglive.com/stocks/micron-beats-adds-36-billion-to-buyback-and-sees-q2-margin-holding-at-about-87/"
     }
   ]
 }
