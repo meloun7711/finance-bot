@@ -7,19 +7,19 @@ Net direction per theme = each outlet's call (up/down × strength) weighted by h
 
 | Theme | Net tilt | Applied (×0.30) |
 |-------|---------:|----------------:|
-| financials | +0.00 | +0.000 |
-| tech | +0.00 | +0.000 |
-| semis | +0.00 | +0.000 |
-| industrial_consumer | +0.00 | +0.000 |
 | defense | +0.00 | +0.000 |
-| energy | +0.00 | +0.000 |
+| semis | +0.00 | +0.000 |
+| financials | +0.00 | +0.000 |
+| materials | +0.00 | +0.000 |
 
 **Headlines (outlet → calls):**
-- Fed raises rates to 4.00%-4.25%, signals more hikes as inflation runs at 3.8% — _financials_ (opb.org)
-- US and China agree to extend trade truce six months, to July 10, 2027, after Trump-Xi G20 meeting — _tech, semis, industrial_consumer_ (wect.com (AP))
-- Russia and Ukraine begin Christmas ceasefire after Trump-brokered holiday truce deal — _defense, energy_ (aljazeera.com)
-- Russia, Ukraine agree to three holiday ceasefires covering Christmas, New Year, and Orthodox Christmas — _defense_ (thedefensepost.com)
-- Micron beats Q1 FY2027 revenue/EPS estimates but shares fall on margin-path and growth-rate concerns — _semis_ (investinglive.com)
+- US launches F-35 precision strike on Cuban naval shipyard/military facility in Havana; Russia and China call emergency UN Security Council meeting — _defense_ (aljazeera.com)
+- US strikes Cuba in major escalation after months of threats; Trump warns of stronger response if Cuba retaliates — _defense_ (opb.org (NPR))
+- Chip stocks lead market lower (SOX -1.5%, all 30 components red) as weak 7-year Treasury auction tails by most since 2023 and yields spike — _semis, financials_ (thestreet.com)
+- 10-year Treasury yield rises to ~5.05%, on course for first year-end close above 5% since 2001 — _financials_ (stockanalysis.com)
+- Fed raises rate target to 4.00%-4.25%, signals more hikes likely in 2027 as inflation runs near 3.7-3.8% — _financials_ (federalreserve.gov)
+- G20 Doral Declaration (Miami summit) urges members to avoid unnecessary export restrictions on critical minerals, widely read as rebuke of China's rare-earth curbs — _materials_ (mining.com)
+- Brazil, Canada and Mexico announce trilateral critical-minerals cooperation framework at G20 sidelines in Miami — _materials_ (koreajoongangdaily.com)
 
 **Outlet reliability (learned, per theme):**
 - ajc.com (overall 0.31): financials 0.20
