@@ -8,18 +8,19 @@ Net direction per theme = each outlet's call (up/down × strength) weighted by h
 | Theme | Net tilt | Applied (×0.30) |
 |-------|---------:|----------------:|
 | defense | +0.00 | +0.000 |
+| energy | +0.00 | +0.000 |
 | semis | +0.00 | +0.000 |
+| ai | +0.00 | +0.000 |
 | financials | +0.00 | +0.000 |
 | materials | +0.00 | +0.000 |
 
 **Headlines (outlet → calls):**
-- US launches F-35 precision strike on Cuban naval shipyard/military facility in Havana; Russia and China call emergency UN Security Council meeting — _defense_ (aljazeera.com)
-- US strikes Cuba in major escalation after months of threats; Trump warns of stronger response if Cuba retaliates — _defense_ (opb.org (NPR))
-- Chip stocks lead market lower (SOX -1.5%, all 30 components red) as weak 7-year Treasury auction tails by most since 2023 and yields spike — _semis, financials_ (thestreet.com)
-- 10-year Treasury yield rises to ~5.05%, on course for first year-end close above 5% since 2001 — _financials_ (stockanalysis.com)
-- Fed raises rate target to 4.00%-4.25%, signals more hikes likely in 2027 as inflation runs near 3.7-3.8% — _financials_ (federalreserve.gov)
-- G20 Doral Declaration (Miami summit) urges members to avoid unnecessary export restrictions on critical minerals, widely read as rebuke of China's rare-earth curbs — _materials_ (mining.com)
-- Brazil, Canada and Mexico announce trilateral critical-minerals cooperation framework at G20 sidelines in Miami — _materials_ (koreajoongangdaily.com)
+- US strikes on Cuba (Dec 28) leave tensions elevated into year-end: FAA briefly closed Cuban airspace to US carriers, UN Security Council held emergency session, Rubio held talks with Havana while Trump said Washington 'will never apologise' — _defense_ (pbs.org)
+- Trump renews threats against Iran, saying Tehran is 'at the end of the line' and the US could 'finish it off' if it doesn't comply, though he says no new strikes are urgent — _defense, energy_ (gulfnews.com)
+- US Congress passes sweeping Export Controls Modernization Act of 2026 (AI chips/compute), tightening licensing for advanced data-center chip sales and cloud/remote AI compute access to China; expected to take effect around Jan 1, 2027 — _semis, ai_ (gtlaw.com)
+- 10-year Treasury yield holds near 5.05%, first year-end close above 5% since 2001, after Fed hiked to 4.00%-4.25% on Dec 9 and signaled more hikes likely in 2027 amid inflation near 3.7-3.8% — _financials_ (federalreserve.gov)
+- China's suspension of broad rare-earth and battery-material export controls is set to expire January 10, 2027; unless extended, paused curbs on rare-earth processing tech and battery materials would take effect, keeping supply risk elevated — _materials_ (spglobal.com)
+- OPEC+ ended its late-Nov meeting without disclosing Q1 2027 production targets amid member disagreement (Iraq quota push) and Venezuela supply disruption, leaving oil supply outlook for early 2027 unsettled — _energy_ (ctvnews.ca)
 
 **Outlet reliability (learned, per theme):**
 - ajc.com (overall 0.31): financials 0.20
